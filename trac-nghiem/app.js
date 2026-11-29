@@ -30,6 +30,8 @@
   }
   function updateSetup() {
     const competition = document.querySelector('[name="mode"]:checked').value === 'submit';
+    document.querySelector('.selects').hidden = competition;
+    $('start').style.marginLeft = competition ? 'auto' : '';
     $('deck').disabled = competition;
     $('count').disabled = competition;
     if (competition) {
