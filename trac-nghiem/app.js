@@ -38,6 +38,11 @@
   if ($('submit-mode').disabled) { $('connection-note').hidden=false; $('connection-note').textContent='Chế độ nộp kết quả chưa mở. Bạn vẫn có thể luyện tập và thử thách.'; }
   function updateMode() {
     const value=document.querySelector('[name="mode"]:checked').value;
+    if (value === 'submit') {
+      $('deck').value = 'all';
+      updateSetup();
+      $('count').value = '20';
+    }
     $('start').firstChild.textContent=value==='practice'?'Bắt đầu luyện tập ':value==='challenge'?'Bắt đầu thử thách ':'Bắt đầu làm bài ';
     $('learner-form').hidden=value!=='submit';
     $('learner-form').querySelectorAll('input').forEach(i=>i.disabled=value!=='submit');
