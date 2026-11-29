@@ -80,10 +80,10 @@ function validateSubmission_(raw) {
   if (!validId_(raw.submissionId) || !validToken_(raw.receiptToken)) fail_('INVALID','Mã bài nộp không hợp lệ.');
   if (raw.bankVersion !== CONFIG.BANK_VERSION) fail_('VERSION','Phiên bản đề đã thay đổi. Hãy tải lại trang trước khi làm lượt mới.');
   if (raw.eventCode !== CONFIG.EVENT_CODE || raw.siteUrl !== CONFIG.SITE_URL || raw.mode !== 'submit') fail_('INVALID','Mã buổi hoặc nguồn bài nộp không hợp lệ.');
-  if (!['all','1','2'].includes(raw.deck)) fail_('INVALID','Bộ câu hỏi không hợp lệ.');
+  if (raw.deck !== 'all') fail_('INVALID','Thi đấu yêu cầu toàn bộ chủ đề và đủ 20 câu.');
   if (!raw.student || typeof raw.student !== 'object') fail_('INVALID','Thiếu thông tin học viên.');
   const student = {name:text_(raw.student.name,2,100),school:text_(raw.student.school,2,160),className:text_(raw.student.className,1,30)};
-  if (!Array.isArray(raw.answers) || ![10,20].includes(raw.answers.length) || (raw.deck !== 'all' && raw.answers.length !== 10)) fail_('INVALID','Số câu trả lời không hợp lệ.');
+  if (!Array.isArray(raw.answers) || raw.answers.length !== 20) fail_('INVALID','Thi đấu yêu cầu toàn bộ chủ đề và đủ 20 câu.');
   const seen = {};
   let correct = 0;
   const answers = raw.answers.map(function(a) {

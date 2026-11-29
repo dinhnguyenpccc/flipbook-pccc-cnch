@@ -29,6 +29,15 @@
     if (scores.length) $('best').textContent = 'Dấu mốc trên thiết bị này: ' + Math.max(...scores.map(v => v.percent)) + '% câu đúng. Luyện thêm một lượt nhé!';
   }
   function updateSetup() {
+    const competition = document.querySelector('[name="mode"]:checked').value === 'submit';
+    $('deck').disabled = competition;
+    $('count').disabled = competition;
+    if (competition) {
+      $('deck').value = 'all';
+      $('count').querySelector('option[value="20"]').disabled = false;
+      $('count').value = '20';
+      return;
+    }
     const restricted = $('deck').value !== 'all';
     $('count').querySelector('option[value="20"]').disabled = restricted;
     if (restricted) $('count').value = '10';
@@ -38,11 +47,7 @@
   if ($('submit-mode').disabled) { $('connection-note').hidden=false; $('connection-note').textContent='Chế độ nộp kết quả chưa mở. Bạn vẫn có thể luyện tập và thử thách.'; }
   function updateMode() {
     const value=document.querySelector('[name="mode"]:checked').value;
-    if (value === 'submit') {
-      $('deck').value = 'all';
-      updateSetup();
-      $('count').value = '20';
-    }
+    updateSetup();
     $('start').firstChild.textContent=value==='practice'?'Bắt đầu luyện tập ':value==='challenge'?'Bắt đầu thử thách ':'Bắt đầu làm bài ';
     $('learner-form').hidden=value!=='submit';
     $('learner-form').querySelectorAll('input').forEach(i=>i.disabled=value!=='submit');
@@ -66,6 +71,7 @@
       $('connection-note').hidden=true;
     }else learner=null;
     mode=chosenMode;
+    updateSetup();
     session = core.makeSession(bank, $('deck').value, Number($('count').value));
     position = 0; finished = false;
     timing={startedAt:new Date().toISOString(),startTick:performance.now()};pendingSubmission=null;receivedReceipt=null;submissionBusy=false;
