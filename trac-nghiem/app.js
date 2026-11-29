@@ -69,7 +69,7 @@
   });
   function renderQuestion() {
     const q = session[position], showAnswers = mode === 'practice' && q.checked, locked = showAnswers || !!pendingSubmission;
-    $('mode-label').textContent = mode === 'practice' ? 'Luyện tập · giải thích từng câu' : mode==='challenge'?'Thử thách · chấm cuối lượt':'Nộp kết quả · chấm khi nộp';
+    $('mode-label').textContent = mode === 'practice' ? 'Luyện tập · giải thích từng câu' : mode==='challenge'?'Thi thử · chấm cuối lượt':'Thi đấu · chấm khi nộp';
     $('counter').textContent = 'Câu ' + (position + 1).toString().padStart(2,'0') + ' / ' + session.length;
     const answered = session.filter(x => x.choice !== null).length;
     $('answered').textContent = 'Đã chọn ' + answered + '/' + session.length;
