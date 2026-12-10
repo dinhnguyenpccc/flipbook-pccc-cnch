@@ -23,6 +23,6 @@ Mở `questions.js`. Mỗi câu có `id` riêng, `deck` (1 hoặc 2), `topic`, `
 
 ## Xuất bản
 
-Giữ toàn bộ thư mục `trac-nghiem` ở thư mục gốc của repository đã bật GitHub Pages. Website này dùng đường dẫn tương đối, không cần cài thư viện hay build. Liên kết `../` mở flipbook tại trang gốc.
+Giữ toàn bộ thư mục `trac-nghiem` ở thư mục gốc của repository đã bật GitHub Pages. Website này dùng đường dẫn tương đối, không cần cài thư viện hay build. Liên kết `../so-tay-chung/` mở sổ tay chung; trang gốc là mục lục các flipbook.
 
 Đây là trang tuyên truyền và tự luyện, đáp án tồn tại trong mã trang công khai. Thông tin học viên tự khai, chưa có xác thực danh tính hoặc cơ chế bảo mật đề cho kỳ thi chính thức. Chế độ nộp kết quả chỉ thu thông tin khi học viên chủ động chọn và nộp bài.
