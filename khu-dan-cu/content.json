@@ -1,0 +1,980 @@
+{
+  "title": "PCCC & CNCH tại khu dân cư",
+  "edition": "14/12/2026",
+  "sources": [
+    [
+      "Tài liệu 02 — Trưởng thôn, tổ trưởng tổ dân phố và thành viên đội dân phòng (C07 & Trường Đại học PCCC, 6/2025)",
+      "https://drive.google.com/file/d/1t2zf1VBpvGSCyzgPpNIZHVk5w2kQdmDM/view"
+    ],
+    [
+      "Bộ tài liệu huấn luyện C07 năm 2025",
+      "https://drive.google.com/drive/folders/1maTekLyHGst_OPgJLP26lozRmzvDLnuR"
+    ],
+    [
+      "AHA 2025 — Adult Basic Life Support",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+    ],
+    [
+      "NHS — Burns and scalds",
+      "https://www.nhs.uk/conditions/burns-and-scalds/"
+    ]
+  ],
+  "pages": [
+    {
+      "section": "SỔ TAY KHU DÂN CƯ",
+      "title": "Chủ động phòng cháy.\nVững vàng tại chỗ.",
+      "lead": "PCCC & CNCH dành cho trưởng thôn, tổ trưởng tổ dân phố và thành viên đội dân phòng.",
+      "items": [
+        [
+          "Nắm địa bàn · Rõ nhiệm vụ",
+          "Phòng ngừa từ từng hộ, chuẩn bị lực lượng và phương tiện tại chỗ."
+        ],
+        [
+          "Báo sớm · Cứu đúng · Phối hợp tốt",
+          "Ưu tiên tính mạng; hỗ trợ trong khả năng và điều kiện an toàn."
+        ]
+      ],
+      "note": "114  Báo cháy, cứu nạn, cứu hộ     •     115  Cấp cứu y tế",
+      "source": "Biên soạn 14/12/2026 • Từ Tài liệu 02, C07 & Trường Đại học PCCC, 6/2025",
+      "label": [
+        "AN TOÀN TỪ CỘNG ĐỒNG",
+        "Mỗi người rõ việc. Mỗi ngõ có lối thoát."
+      ],
+      "kind": "cover"
+    },
+    {
+      "section": "BẮT ĐẦU TỪ ĐÂY",
+      "title": "Tra đúng việc,\nlàm đúng lúc.",
+      "lead": "Mỗi trang là một việc cần nhớ và có thể trao đổi trong buổi sinh hoạt khu dân cư.",
+      "items": [
+        [
+          "03–06 | Tổ chức tại chỗ",
+          "Trách nhiệm, chỉ huy và bản đồ địa bàn."
+        ],
+        [
+          "07–15 | Phòng ngừa & chuẩn bị",
+          "Nguy cơ ở thôn, phố; nhắc hộ dân; phương tiện; thực tập."
+        ],
+        [
+          "16–20 | Xử lý cháy ban đầu",
+          "Báo động, gọi 114, chia nhóm và sử dụng phương tiện."
+        ],
+        [
+          "21–27 | Thoát nạn, cứu nạn & phối hợp",
+          "Hỗ trợ người dân, sơ cứu, bàn giao và khắc phục hậu quả."
+        ],
+        [
+          "28–32 | Tình huống & công cụ",
+          "Tự kiểm tra, bảng việc, phiếu liên lạc và nguồn tài liệu."
+        ]
+      ],
+      "note": "Mở Mục lục để tìm nội dung. Chế độ đọc hiển thị chữ lớn; dùng PDF khi cần in hoặc lưu.",
+      "source": "Cấu trúc sổ tay",
+      "label": [
+        "ĐỌC • THẢO LUẬN • THỰC HÀNH",
+        "Bắt đầu từ những nguy cơ đang có tại địa bàn."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "01 / TỔ CHỨC TẠI CHỖ",
+      "title": "Trưởng thôn,\ntổ trưởng làm gì?",
+      "lead": "Kết nối người dân với chính quyền, duy trì phòng ngừa và tổ chức phối hợp khi có sự cố.",
+      "items": [
+        [
+          "Tuyên truyền sát thực tế",
+          "Chọn nguy cơ của địa bàn để phổ biến tại họp dân, qua loa truyền thanh và nhóm liên lạc."
+        ],
+        [
+          "Nắm tình hình, đôn đốc khắc phục",
+          "Ghi nhận lối thoát bị chặn, nguy cơ điện, nguồn lửa; phản ánh UBND cấp xã, Công an cấp xã."
+        ],
+        [
+          "Chuẩn bị lực lượng và phương án",
+          "Phối hợp đội dân phòng, chủ hộ và các cơ sở; thống nhất cách báo động, điểm tập kết, đường đón xe."
+        ],
+        [
+          "Tham gia xử lý khi có cháy",
+          "Báo cháy nhanh, tổ chức người và phương tiện thuộc phạm vi quản lý; thực hiện nhiệm vụ chỉ huy theo quy định."
+        ]
+      ],
+      "note": "Một đầu mối điều phối; mỗi nhiệm vụ có người phụ trách và người thay thế.",
+      "source": "TL02 • mục 1.2.1, tr. 13–15",
+      "label": [
+        "KẾT NỐI • ĐÔN ĐỐC • PHỐI HỢP",
+        "Biến việc phòng cháy thành việc thường xuyên."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "01 / TỔ CHỨC TẠI CHỖ",
+      "title": "Đội dân phòng:\nrõ việc, sẵn sàng.",
+      "lead": "Đội dân phòng là lực lượng PCCC & CNCH tại thôn, tổ dân phố do chính quyền địa phương thành lập.",
+      "items": [
+        [
+          "Đề xuất biện pháp phòng ngừa",
+          "Tham mưu nội quy, giải pháp an toàn và việc chuẩn bị lực lượng, phương tiện phù hợp địa bàn."
+        ],
+        [
+          "Thực hiện nhiệm vụ được phân công",
+          "Nắm nguy cơ, nhắc nhở hộ dân, duy trì phương tiện; tham gia chữa cháy, cứu nạn khi được huy động."
+        ],
+        [
+          "Tuyên truyền và thực tập",
+          "Hướng dẫn kỹ năng đã được huấn luyện; tham gia xây dựng, thực tập phương án."
+        ],
+        [
+          "Giữ liên lạc và phối hợp",
+          "Biết ai chỉ huy, ai thay thế; báo vị trí, tình trạng và nguy cơ trong quá trình làm nhiệm vụ."
+        ]
+      ],
+      "note": "Trang bị bảo hộ không biến khu vực đầy khói hoặc thiếu ôxy thành nơi an toàn để đi vào.",
+      "source": "TL02 • mục 1.2.2, tr. 15–18; mục 4.4.1",
+      "label": [
+        "BIẾT VIỆC • BIẾT DỤNG CỤ • BIẾT GIỚI HẠN",
+        "Thực hiện trong khả năng và điều kiện an toàn."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "01 / TỔ CHỨC TẠI CHỖ",
+      "title": "Ai chỉ huy\nkhi Công an chưa đến?",
+      "lead": "Xác định đúng nơi xảy ra cháy trước khi xác định người chỉ huy.",
+      "items": [
+        [
+          "Cháy tại cơ sở",
+          "Người đứng đầu cơ sở chỉ huy; nếu vắng mặt: đội trưởng đội PCCC & CNCH cơ sở, chuyên ngành hoặc người được ủy quyền theo quy định."
+        ],
+        [
+          "Cháy phương tiện đang lưu thông",
+          "Người chỉ huy phương tiện hoặc chủ phương tiện; nếu vắng mặt thì người điều khiển phương tiện."
+        ],
+        [
+          "Cháy khác tại thôn, tổ dân phố",
+          "Trưởng thôn, tổ trưởng tổ dân phố chỉ huy; nếu vắng mặt: đội trưởng đội dân phòng hoặc người được ủy quyền."
+        ],
+        [
+          "Khi chỉ huy Công an có mặt",
+          "Báo cáo tình hình, bàn giao quyền chỉ huy và tiếp tục phối hợp theo phân công."
+        ]
+      ],
+      "note": "Không mặc định trưởng thôn, tổ trưởng chỉ huy mọi vụ cháy xảy ra trên địa bàn.",
+      "source": "TL02 • mục 3.4.2, tr. 112–113 • dẫn Điều 28 Luật PCCC & CNCH",
+      "label": [
+        "ĐÚNG PHẠM VI • MỘT ĐẦU MỐI",
+        "Bàn giao rõ ràng khi lực lượng Công an tiếp nhận."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "01 / TỔ CHỨC TẠI CHỖ",
+      "title": "Nắm địa bàn\ntrước khi cần đến.",
+      "lead": "Dùng sơ đồ đơn giản, thống nhất tên ngõ, số nhà và các mốc dễ nhận biết.",
+      "items": [
+        [
+          "Đánh dấu nơi nguy cơ cao",
+          "Nhà ở kết hợp kinh doanh, nhà trọ, kho, điểm sạc xe, nơi chứa nhiên liệu hoặc vật liệu dễ cháy."
+        ],
+        [
+          "Đánh dấu đường tiếp cận và nước",
+          "Ngõ hẹp, ngõ cụt, cổng khóa; vị trí xe chữa cháy có thể dừng; trụ nước, bể và nguồn nước có thể khai thác."
+        ],
+        [
+          "Đánh dấu nơi cần hỗ trợ",
+          "Thống nhất người hỗ trợ trẻ nhỏ, người cao tuổi, người khuyết tật; giữ thông tin cá nhân trong nhóm có nhiệm vụ."
+        ],
+        [
+          "Đánh dấu điểm tập kết",
+          "Chọn nơi ngoài vùng khói, tránh công trình có thể sập và không chắn đường xe chữa cháy."
+        ]
+      ],
+      "note": "Cập nhật sơ đồ khi đổi công năng nhà, đường đi, nguồn nước hoặc người cần hỗ trợ.",
+      "source": "TL02 • mục 1.2.1.5; mục 3.3, tr. 109–111 • vận dụng tại khu dân cư",
+      "label": [
+        "NGUY CƠ → LỐI ĐẾN → NGUỒN NƯỚC → TẬP KẾT",
+        "Một sơ đồ chung cho người điều phối và đội dân phòng."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Ở thôn: quản lý\nnguồn lửa ngoài trời.",
+      "lead": "Rơm rạ, gỗ, củi, kho nông sản và công trình phụ có thể làm cháy lan sang nhà ở.",
+      "items": [
+        [
+          "Tách vật dễ cháy khỏi bếp, đèn",
+          "Không chất rơm, củi sát nguồn nhiệt, dây điện hoặc tường nhà hàng xóm; giữ lối đi quanh khu chứa."
+        ],
+        [
+          "Quản lý việc đốt và dùng lửa",
+          "Không đốt rác, thực bì khi gió mạnh hoặc gần chất cháy; tuân thủ quy định địa phương và quy định bảo vệ rừng."
+        ],
+        [
+          "Nhắc an toàn máy móc, nhiên liệu",
+          "Tắt máy trước khi tiếp nhiên liệu; không chứa xăng dầu cạnh bếp, nơi hàn cắt hoặc trong lối thoát."
+        ],
+        [
+          "Chuẩn bị cho nơi xa nguồn nước",
+          "Nắm đường xe đến, nguồn nước theo mùa; báo ngay nếu cầu, đường hoặc bến lấy nước bị hư hỏng."
+        ]
+      ],
+      "note": "Phát hiện cháy ngoài trời: báo 114, cảnh báo người ở hướng khói và hướng cháy lan; không tự vào vùng bị lửa bao vây.",
+      "source": "TL02 • mục 2.1–2.3; mục 3.3 • vận dụng địa bàn thôn",
+      "label": [
+        "NGUỒN LỬA CÓ NGƯỜI TRÔNG",
+        "Giảm chất cháy tích tụ quanh nhà và đường đi."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Ở phố: giữ lối thoát\nqua tầng một.",
+      "lead": "Nhà ống, nhà trọ và nhà ở kết hợp kinh doanh dễ bị khói, lửa chặn cầu thang.",
+      "items": [
+        [
+          "Tách chỗ ở với nguy cơ cháy",
+          "Nhắc chủ hộ sắp xếp hàng hóa, xe và nguồn nhiệt hợp lý; có giải pháp ngăn cháy, khói phù hợp."
+        ],
+        [
+          "Giữ lối đi liên tục ra ngoài",
+          "Không để xe, hàng, lồng sắt hoặc khóa khó mở chặn cửa, hành lang, cầu thang."
+        ],
+        [
+          "Chuẩn bị lối thoát thay thế",
+          "Cả nhà biết cách mở cửa và lối thoát dự kiến; giải pháp qua ban công, sân thượng phải được đánh giá an toàn."
+        ],
+        [
+          "Nhà trọ cần báo động đến từng phòng",
+          "Chủ nhà hướng dẫn người mới thuê biết địa chỉ, lối ra, vị trí bình và cách gọi trợ giúp."
+        ]
+      ],
+      "note": "Không coi mái tôn, ban công nhà bên hoặc thang dây tự chế là lối thoát an toàn mặc định.",
+      "source": "TL02 • mục 1.2.3; mục 2.3.2; mục 4.1.2",
+      "label": [
+        "LỐI ĐI THÔNG • CỬA MỞ ĐƯỢC",
+        "Thoát nạn cần được chuẩn bị trước khi có khói."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Điện và pin:\nphát hiện sớm bất thường.",
+      "lead": "Mùi khét, ổ cắm nóng, dây sém, pin phồng hoặc phát tiếng lạ đều cần được xử lý.",
+      "items": [
+        [
+          "Dùng điện đúng tải",
+          "Không cắm nhiều thiết bị công suất lớn vào một ổ; nhờ người có chuyên môn sửa dây hở, ổ lỏng, aptomat hay nhảy."
+        ],
+        [
+          "Sạc đúng thiết bị, đúng chỗ",
+          "Dùng pin và bộ sạc phù hợp; sạc có giám sát trên bề mặt khó cháy, xa vật dễ cháy."
+        ],
+        [
+          "Giữ nơi sạc khỏi lối thoát",
+          "Không sạc xe chắn cửa, chân cầu thang; không dùng pin bị va đập, phồng, quá nóng hoặc đã hỏng."
+        ],
+        [
+          "Khi pin bốc khói, cháy",
+          "Báo động, rời xa, gọi 114; không cầm hoặc di chuyển bộ pin đang cháy. Tránh khói và nguy cơ bùng lại."
+        ]
+      ],
+      "note": "Chỉ ngắt điện từ vị trí an toàn. Không chạm vào thiết bị hoặc tủ điện đang cháy, ngập nước.",
+      "source": "TL02 • mục 2.3.1.1, tr. 46–48; mục 4.1.1 • vận dụng sạc pin",
+      "label": [
+        "KHÔNG QUÁ TẢI • KHÔNG CHẮN LỐI RA",
+        "Ngắt nguy cơ trước khi thành đám cháy."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Bếp, gas, thờ cúng\nvà hàn cắt.",
+      "lead": "Nguồn nhiệt phải được trông coi và cách xa vật dễ cháy.",
+      "items": [
+        [
+          "Bếp và dầu mỡ",
+          "Không bỏ bếp đang đun; nếu dầu trong chảo cháy, tắt nguồn nhiệt khi an toàn, đậy kín bằng nắp phù hợp; không đổ nước, không bê chảo."
+        ],
+        [
+          "Ngửi thấy mùi gas",
+          "Không bật, tắt công tắc, không tạo lửa. Đưa người ra ngoài; khóa van, mở cửa bằng tay chỉ khi an toàn; gọi hỗ trợ từ ngoài vùng rò rỉ."
+        ],
+        [
+          "Hương, nến và đốt vàng mã",
+          "Dùng nơi ổn định, xa rèm, giấy, gỗ; có người trông đến khi tắt hẳn, thu gom tàn nguội."
+        ],
+        [
+          "Hàn cắt, sửa chữa",
+          "Dọn hoặc che chắn chất cháy; bố trí người giám sát, bình phù hợp và kiểm tra khu vực sau khi kết thúc."
+        ]
+      ],
+      "note": "Bình gas bị lửa nung nóng hoặc rò rỉ không kiểm soát: rút ra xa, cảnh báo xung quanh và gọi 114.",
+      "source": "TL02 • mục 2.3.1.2, tr. 48–50; mục 3.1",
+      "label": [
+        "CÓ NGƯỜI TRÔNG • CÓ KHOẢNG CÁCH",
+        "Không dùng nước cho đám cháy dầu mỡ."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Chuẩn bị thoát nạn\ncho từng hộ.",
+      "lead": "Mỗi người biết đường ra; người cần trợ giúp có người hỗ trợ cụ thể.",
+      "items": [
+        [
+          "Thử mở cửa khi ở trong nhà",
+          "Chìa khóa, chốt và dụng cụ mở cửa đặt nơi người lớn dễ lấy; không làm chậm việc thoát ra khi khẩn cấp."
+        ],
+        [
+          "Phân công hỗ trợ",
+          "Thống nhất người đón trẻ, hỗ trợ người già, người khuyết tật; có người thay nếu người chính vắng mặt."
+        ],
+        [
+          "Chọn điểm gặp nhau",
+          "Ra ngoài đến điểm tập kết; báo ngay người chưa thấy cho đầu mối, không tự quay vào tìm."
+        ],
+        [
+          "Tập một lượt khi chưa có cháy",
+          "Đi thử lối chính, lối thay thế; hướng dẫn cách báo vị trí nếu bị kẹt và cách gọi 114."
+        ]
+      ],
+      "note": "Không lắp rào, khóa hoặc chất đồ làm mất đường thoát; không cất dụng cụ thoát nạn ở nơi chỉ có một người biết.",
+      "source": "TL02 • mục 2.3.2; mục 4.1.2, tr. 116–120",
+      "label": [
+        "BIẾT LỐI RA • BIẾT NGƯỜI HỖ TRỢ",
+        "Thống nhất trước, tập thử cùng nhau."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Đi địa bàn:\nnhìn gì, ghi gì?",
+      "lead": "Nhắc nhở và phối hợp tự kiểm tra theo nhiệm vụ được phân công; báo cơ quan có thẩm quyền khi cần.",
+      "items": [
+        [
+          "Nhìn nguồn gây cháy",
+          "Điện, sạc pin, bếp, thờ cúng, hàn cắt; hàng hóa dễ cháy có để sát nguồn nhiệt không?"
+        ],
+        [
+          "Nhìn lối thoát và đường xe",
+          "Cửa có mở được từ trong? Cầu thang có bị chặn? Ngõ, điểm lấy nước có bị chiếm dụng?"
+        ],
+        [
+          "Nhìn phương tiện và con người",
+          "Bình có dễ lấy, còn bảo đảm theo hướng dẫn? Chủ hộ có biết báo cháy, thoát nạn và hỗ trợ người yếu thế?"
+        ],
+        [
+          "Ghi việc và theo dõi kết quả",
+          "Ghi vị trí, nguy cơ, người xử lý, thời điểm hoàn thành đã thống nhất; chuyển UBND cấp xã, Công an cấp xã nếu vượt khả năng."
+        ]
+      ],
+      "note": "Đội dân phòng, trưởng thôn, tổ trưởng không tự nhận thẩm quyền thanh tra hoặc xử phạt vi phạm.",
+      "source": "TL02 • mục 1.2.1.3; mục 1.2.2.2; mục 2.3.2",
+      "label": [
+        "PHÁT HIỆN → NHẮC NHỞ → GHI NHẬN → THEO DÕI",
+        "Một nguy cơ được xử lý tốt hơn nhiều lời nhắc chung."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Tuyên truyền ngắn,\nngười dân dễ làm.",
+      "lead": "Mỗi buổi chọn một nguy cơ, một thao tác và một việc hộ dân thực hiện ngay.",
+      "items": [
+        [
+          "Nói bằng tình huống gần gũi",
+          "Ví dụ: xe sạc chắn cầu thang, khóa cửa cuốn khi ngủ, đốt rác sát đống rơm."
+        ],
+        [
+          "Cho người dân thực hành",
+          "Chỉ vị trí ngắt điện an toàn, tìm lối ra, đọc nhãn bình, nói thử nội dung gọi 114."
+        ],
+        [
+          "Thông điệp có thể đọc trên loa",
+          "“Bà con giữ lối thoát thông thoáng, tắt nguồn nhiệt khi không sử dụng, sạc pin có giám sát. Có cháy: hô báo, thoát ra nơi an toàn và gọi 114.”"
+        ],
+        [
+          "Kết thúc bằng một việc cụ thể",
+          "Mời từng hộ dọn lối ra, thử mở cửa hoặc thống nhất người hỗ trợ; lần sau hỏi kết quả."
+        ]
+      ],
+      "note": "Phổ biến địa chỉ và mốc đường dễ nhận biết; không phát tán hình ảnh người bị nạn hoặc thông tin cá nhân trong nhóm công khai.",
+      "source": "TL02 • mục 1.2.1.1; mục 1.2.2.3 • mẫu tuyên truyền vận dụng",
+      "label": [
+        "MỘT NGUY CƠ • MỘT THAO TÁC • MỘT VIỆC LÀM",
+        "Tổ liên gia và điểm chữa cháy công cộng cùng tham gia."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Phương tiện sẵn sàng,\nlấy được ngay.",
+      "lead": "Lập danh mục tại điểm chữa cháy công cộng và nơi bảo quản của đội dân phòng.",
+      "items": [
+        [
+          "Bình chữa cháy",
+          "Đúng loại nguy cơ; nhãn rõ; chốt, niêm phong, vòi và vỏ nguyên vẹn; kiểm tra áp kế hoặc khối lượng theo hướng dẫn từng loại."
+        ],
+        [
+          "Vòi, lăng, bơm, nguồn nước",
+          "Đầu nối tương thích; vòi không rách, gập; người được huấn luyện kiểm tra hoạt động và khả năng lấy nước."
+        ],
+        [
+          "Đèn, dụng cụ, bảo hộ, túi sơ cứu",
+          "Bố trí dễ lấy, có người quản lý; kiểm tra pin đèn, tình trạng găng, mũ và vật tư sơ cứu."
+        ],
+        [
+          "Ghi sổ và phục hồi sau sử dụng",
+          "Ghi ngày, tình trạng, người kiểm tra; sửa, nạp lại hoặc thay thế phương tiện không đạt; bố trí phương tiện thay thế."
+        ]
+      ],
+      "note": "Không phun thử bình tùy tiện; bình đã sử dụng phải được xử lý, nạp lại theo hướng dẫn. Không để dụng cụ trong tủ khóa không có người mở.",
+      "source": "TL02 • mục 2.3.3–2.3.4, tr. 59–74; mục 3.2",
+      "label": [
+        "DỄ THẤY • DỄ LẤY • DÙNG ĐƯỢC",
+        "Bảo quản theo hướng dẫn nhà sản xuất và kế hoạch địa phương."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "02 / PHÒNG NGỪA & CHUẨN BỊ",
+      "title": "Phương án phải\nthực tập được.",
+      "lead": "Chọn tình huống phù hợp địa bàn: cháy nhà trọ, nhà ở kết hợp bán hàng hoặc kho nông sản.",
+      "items": [
+        [
+          "Chuẩn bị trước buổi tập",
+          "Phối hợp chính quyền, Công an cấp xã; thống nhất kịch bản, vai trò, phương tiện, đường tiếp cận và điểm tập kết."
+        ],
+        [
+          "Tập chuỗi hành động",
+          "Báo động giả định, liên lạc nội bộ, hỗ trợ thoát nạn, lấy phương tiện, đón xe và bàn giao tình hình."
+        ],
+        [
+          "Đánh giá bằng kết quả",
+          "Tin báo có rõ địa chỉ? Có ai bị bỏ sót? Phương tiện có lấy được? Ngõ và lối thoát có thông?"
+        ],
+        [
+          "Rút kinh nghiệm, cập nhật",
+          "Ghi vướng mắc, giao người khắc phục; chỉnh sơ đồ và phân công sau thay đổi thực tế."
+        ]
+      ],
+      "note": "Diễn tập dùng liên lạc giả định, không gọi số khẩn cấp thật để thử; không tạo khói, lửa hoặc tình huống nguy hiểm ngoài kiểm soát.",
+      "source": "TL02 • mục 3.3, tr. 109–111; mục 1.2.1.5",
+      "label": [
+        "CÙNG TẬP → NHẬN VƯỚNG → SỬA NGAY",
+        "Thực tập theo kế hoạch được tổ chức tại địa phương."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "03 / XỬ LÝ CHÁY BAN ĐẦU",
+      "title": "Vừa phát hiện cháy:\nđừng chờ đủ người.",
+      "lead": "Báo động và báo cháy ngay; tổ chức các việc đồng thời theo số người có mặt.",
+      "items": [
+        [
+          "Hô báo và gọi 114",
+          "Nói rõ có cháy, vị trí; kích hoạt cách báo động đã thống nhất. Một người gọi, người khác hỗ trợ thoát nạn."
+        ],
+        [
+          "Ưu tiên đưa người ra an toàn",
+          "Hướng dẫn lối ra không có khói, hỗ trợ người cần giúp; chỉ vị trí người bị kẹt cho lực lượng chuyên nghiệp."
+        ],
+        [
+          "Ngắt nguy cơ khi làm được an toàn",
+          "Ngắt điện, khóa gas từ vị trí an toàn; giữ lối rút lui. Không tiến vào khói để thao tác."
+        ],
+        [
+          "Dập cháy nhỏ và đón lực lượng",
+          "Chỉ dùng phương tiện phù hợp khi đủ điều kiện; cử người mở đường, đón xe, cung cấp nguồn nước."
+        ]
+      ],
+      "note": "Không trì hoãn gọi 114 để tự chữa cháy. Nếu chỉ có một người: báo động, gọi trợ giúp và rời vùng nguy hiểm.",
+      "source": "TL02 • mục 1.2.1.4; chương 3; mục 4.1",
+      "label": [
+        "BÁO ĐỘNG • 114 • CỨU NGƯỜI AN TOÀN",
+        "Các việc triển khai đồng thời, không chờ lần lượt."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "03 / XỬ LÝ CHÁY BAN ĐẦU",
+      "title": "Gọi 114:\nnói rõ để đến nhanh.",
+      "lead": "Gọi từ vị trí an toàn; cung cấp thông tin biết được và nghe hướng dẫn của tổng đài.",
+      "items": [
+        [
+          "Cháy ở đâu?",
+          "Số nhà, tên đường hoặc thôn, xã/phường, tỉnh/thành; mốc dễ thấy, ngõ vào và chỗ xe có thể tiếp cận."
+        ],
+        [
+          "Đang cháy gì, quy mô thế nào?",
+          "Nhà ở, cửa hàng, kho; tầng cháy; khói, lửa đang lan; bình gas, nhiên liệu, điện hoặc hóa chất liên quan."
+        ],
+        [
+          "Có ai bị kẹt?",
+          "Số người ước tính, tầng/phòng hoặc vị trí cuối cùng nhìn thấy; người cần hỗ trợ đặc biệt."
+        ],
+        [
+          "Ai báo và ai đón?",
+          "Tên, số gọi lại; cử người ở đầu ngõ an toàn đón lực lượng. Giữ máy để nhận hướng dẫn hoặc gọi lại."
+        ]
+      ],
+      "note": "Mẫu: “Cháy nhà số…, ngõ…, xã/phường…, tỉnh/thành…; cháy tầng…; có… người có thể còn ở…; tôi tên…, số máy…”.",
+      "source": "TL02 • mục 1.2.1.4; chương 3 • mẫu thông tin báo cháy vận dụng",
+      "label": [
+        "ĐỊA CHỈ • ĐÁM CHÁY • NGƯỜI KẸT • LIÊN LẠC",
+        "Có người bị thương: đồng thời gọi cấp cứu 115."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "03 / XỬ LÝ CHÁY BAN ĐẦU",
+      "title": "Chia bốn nhóm việc,\ngiữ một đầu mối.",
+      "lead": "Tùy người và phương tiện thực tế; không điều người chưa được huấn luyện vào khu vực nguy hiểm.",
+      "items": [
+        [
+          "1 | Thông tin và đón xe",
+          "Gọi 114, báo chính quyền và Công an cấp xã; mở đường, dẫn lực lượng đến đúng vị trí."
+        ],
+        [
+          "2 | Hướng dẫn thoát nạn",
+          "Dẫn người theo lối an toàn; hỗ trợ nhóm yếu thế; tập hợp, đếm người và báo người chưa thấy."
+        ],
+        [
+          "3 | Chữa cháy ban đầu",
+          "Người đã huấn luyện dùng phương tiện phù hợp; quan sát nguy cơ, giữ liên lạc và lối rút."
+        ],
+        [
+          "4 | Hậu cần, sơ cứu, bảo vệ",
+          "Mang phương tiện, chỉ nguồn nước, gọi 115, sơ cứu tại nơi an toàn; ngăn người quay vào và giữ đường thông."
+        ]
+      ],
+      "note": "Người chỉ huy nắm vị trí từng nhóm; ra lệnh rút ngay khi khói, lửa tăng, có nổ hoặc nguy cơ sập.",
+      "source": "TL02 • mục 3.3–3.4; mục 4.1 • gợi ý phân công tại chỗ",
+      "label": [
+        "THÔNG TIN | THOÁT NẠN | CHỮA CHÁY | HẬU CẦN",
+        "Gợi ý phân công, điều chỉnh theo phương án địa phương."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "03 / XỬ LÝ CHÁY BAN ĐẦU",
+      "title": "Bình chữa cháy:\nchỉ đánh đám cháy nhỏ.",
+      "lead": "Chỉ tiếp cận khi đã báo động, có bình phù hợp, nhìn rõ và luôn còn đường rút an toàn phía sau.",
+      "items": [
+        [
+          "Đọc nhãn, chọn đúng bình",
+          "Dùng theo loại đám cháy ghi trên bình. Không dùng nước cho thiết bị còn điện hoặc dầu mỡ đang cháy."
+        ],
+        [
+          "Thao tác theo hướng dẫn",
+          "Rút chốt, hướng vòi vào gốc lửa, bóp van và quét ngang. Giữ khoảng cách theo nhãn; đứng đầu hướng gió khi ở ngoài trời."
+        ],
+        [
+          "Lưu ý bình CO₂",
+          "Không chạm phần loa phun lạnh; tránh phun vào người; không dùng trong không gian kín nhỏ vì nguy cơ ngạt."
+        ],
+        [
+          "Không khống chế nhanh: rút ngay",
+          "Lửa, khói tăng; nhiệt cao; bình không hiệu quả hoặc mất đường ra: dừng, rút, đóng cửa nếu an toàn."
+        ]
+      ],
+      "note": "Không đứng chặn lối thoát của người khác. Cháy pin xe điện, rò gas hoặc có nguy cơ nổ: rời xa, báo 114.",
+      "source": "TL02 • mục 3.1; mục 3.2.1, tr. 88–98",
+      "label": [
+        "ĐÚNG BÌNH • GỐC LỬA • CÒN ĐƯỜNG RÚT",
+        "Không cố dùng hết bình khi điều kiện đã mất an toàn."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "03 / XỬ LÝ CHÁY BAN ĐẦU",
+      "title": "Vòi, lăng, máy bơm:\nphối hợp mới an toàn.",
+      "lead": "Chỉ người đã được huấn luyện thao tác; làm theo phương án và chỉ huy tại hiện trường.",
+      "items": [
+        [
+          "Kiểm tra trước khi cấp nước",
+          "Chọn nguồn phù hợp; nối chắc vòi, lăng; rải vòi không xoắn, tránh cạnh sắc và chặn lối thoát."
+        ],
+        [
+          "Giữ chắc lăng, thống nhất tín hiệu",
+          "Bố trí người giữ và hỗ trợ phù hợp thiết bị; người cấp nước nhận tín hiệu sẵn sàng, tăng áp từ từ."
+        ],
+        [
+          "Chọn mục tiêu phù hợp",
+          "Không phun nước vào điện chưa cô lập, dầu mỡ hoặc chất phản ứng nguy hiểm với nước. Không tự vận hành hệ thống chưa biết."
+        ],
+        [
+          "Dừng và thu hồi đúng cách",
+          "Báo dừng, giảm áp trước tháo nối; vệ sinh, làm khô, kiểm tra và cất phương tiện sau sử dụng."
+        ]
+      ],
+      "note": "Máy bơm động cơ đặt ngoài trời, xa cửa và cửa hút gió; khí thải CO có thể gây tử vong nếu vận hành trong nhà.",
+      "source": "TL02 • mục 2.3.4; mục 3.2.3, tr. 102–109 • an toàn vận hành",
+      "label": [
+        "NỐI CHẮC → GIỮ CHẮC → CẤP NƯỚC CÓ TÍN HIỆU",
+        "Không tự ý mở, đóng nguồn cấp đột ngột."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Thoát khỏi khói,\nkhông đi xuyên khói.",
+      "lead": "Khói độc và thiếu ôxy có thể làm người mất khả năng thoát nạn rất nhanh.",
+      "items": [
+        [
+          "Chọn lối ra còn an toàn",
+          "Theo lối đã chuẩn bị; cúi thấp khi cần, bám theo đường ra. Không dùng thang máy thông thường khi cháy."
+        ],
+        [
+          "Kiểm tra trước khi mở cửa",
+          "Nếu cửa nóng hoặc khói tràn, không mở; chọn lối khác. Đóng cửa sau khi ra nếu làm được an toàn."
+        ],
+        [
+          "Lối ra bị khói, lửa chặn",
+          "Lùi về phòng ít bị ảnh hưởng, đóng cửa ngăn khói; gọi 114 báo tầng, phòng; ra cửa sổ hoặc ban công an toàn phát tín hiệu."
+        ],
+        [
+          "Ra ngoài và báo đủ người",
+          "Tới điểm tập kết, báo người chưa thấy và vị trí cuối cùng; không quay lại lấy tài sản."
+        ]
+      ],
+      "note": "Khăn ướt không lọc được khí độc, không cho phép đi vào vùng khói. Không nhảy từ trên cao.",
+      "source": "TL02 • mục 4.1.1–4.1.2, tr. 114–120",
+      "label": [
+        "KHÔNG CÓ LỐI AN TOÀN → ĐÓNG CỬA → BÁO VỊ TRÍ",
+        "Không phá cửa làm khói, lửa tràn vào nơi đang trú."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Cứu người:\nđừng tạo thêm nạn nhân.",
+      "lead": "Đội dân phòng hỗ trợ tại vị trí tiếp cận an toàn, theo năng lực và phân công.",
+      "items": [
+        [
+          "Đánh giá trước khi đến gần",
+          "Quan sát điện, khói, khí độc, vật rơi, kết cấu nứt, nguy cơ nổ và đường rút."
+        ],
+        [
+          "Hướng dẫn từ nơi an toàn",
+          "Gọi, chỉ lối, hỗ trợ di chuyển khi có thể tiếp cận an toàn; báo chính xác người kẹt cho 114."
+        ],
+        [
+          "Không tự vào vùng nguy hiểm",
+          "Không vào phòng đầy khói, hầm, bể, giếng hoặc công trình có nguy cơ sập khi thiếu huấn luyện và trang bị chuyên dụng."
+        ],
+        [
+          "Không tự cứu trên cao",
+          "Không dùng dây tự chế hoặc leo qua mái yếu; giữ người khác ra xa, cung cấp vị trí cho lực lượng chuyên nghiệp."
+        ]
+      ],
+      "note": "Mặt nạ lọc không cấp ôxy và không bảo vệ trước mọi khí độc; không dùng nó làm lý do đi vào nơi thiếu ôxy hoặc khói đậm đặc.",
+      "source": "TL02 • mục 4.1–4.2; mục 4.4.1, tr. 132–140",
+      "label": [
+        "QUAN SÁT • BÁO VỊ TRÍ • HỖ TRỢ AN TOÀN",
+        "Không tự xuống giếng, bể để cứu người ngạt khí."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Điện giật, đuối nước,\nngạt khí: giữ khoảng cách.",
+      "lead": "Chặn nguồn nguy hiểm trước; gọi lực lượng hỗ trợ và y tế.",
+      "items": [
+        [
+          "Điện giật",
+          "Không chạm người khi còn tiếp xúc điện. Cắt điện từ nơi an toàn; dây điện rơi, điện cao áp: cách xa, gọi điện lực và 114."
+        ],
+        [
+          "Đuối nước",
+          "Từ bờ an toàn đưa sào, ném phao hoặc vật nổi; không nhảy xuống nếu chưa có kỹ năng và phương tiện cứu phù hợp."
+        ],
+        [
+          "Ngạt khí trong giếng, bể, hầm",
+          "Không xuống cứu; ngăn người khác vào, gọi 114, chỉ đường tiếp cận. Không thử khí bằng lửa."
+        ],
+        [
+          "Sau khi đưa ra nơi an toàn",
+          "Kiểm tra đáp ứng và thở, gọi 115; thực hiện hồi sức theo hướng dẫn. Người bị ngạt khói cần đánh giá y tế."
+        ]
+      ],
+      "note": "Không dốc ngược, vác chạy hoặc ép bụng để “đổ nước” người đuối nước; tránh làm chậm hồi sức.",
+      "source": "TL02 • mục 4.1–4.3; AHA 2025 • nguyên tắc hỗ trợ an toàn",
+      "label": [
+        "KHÔNG CHẠM ĐIỆN • KHÔNG LAO XUỐNG • KHÔNG XUỐNG HẦM",
+        "Cứu người từ vị trí an toàn, gọi 114 và 115."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Hồi sức người lớn:\nnhận biết, gọi, ép tim.",
+      "lead": "Áp dụng khi hiện trường an toàn; người không đáp ứng và không thở bình thường hoặc chỉ thở ngáp.",
+      "items": [
+        [
+          "Gọi trợ giúp ngay",
+          "Gọi 115, bật loa ngoài; nhờ lấy máy khử rung tự động AED nếu có. Kiểm tra thở nhanh, không quá 10 giây."
+        ],
+        [
+          "Ép giữa ngực",
+          "Đặt nằm ngửa trên mặt phẳng cứng; hai tay chồng giữa ngực, nửa dưới xương ức; ép 100–120 lần/phút, sâu 5–6 cm."
+        ],
+        [
+          "Để ngực nở lại hoàn toàn",
+          "Giảm tối đa ngừng ép. Đã học và làm được: 30 lần ép, 2 lần thổi, mỗi lần khoảng 1 giây đủ ngực nhô lên."
+        ],
+        [
+          "Chưa biết thổi: ép liên tục",
+          "Theo hướng dẫn 115; dùng AED theo lời nhắc, không ai chạm người khi máy phân tích hoặc sốc; tiếp tục đến khi được tiếp nhận hoặc có dấu hiệu sống."
+        ]
+      ],
+      "note": "Người đuối nước cần hỗ trợ hô hấp sớm bởi người đã được huấn luyện. Kỹ thuật cho trẻ em khác người lớn.",
+      "source": "TL02 • mục 4.3.2, tr. 127–130; AHA 2025 • Adult BLS",
+      "label": [
+        "100–120 LẦN/PHÚT • SÂU 5–6 CM",
+        "Thực hành trên mô hình cùng người hướng dẫn."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Bỏng, chảy máu:\nsơ cứu tại nơi an toàn.",
+      "lead": "Gọi 115 khi thương tích nặng, khó thở, bỏng rộng hoặc chảy máu nhiều.",
+      "items": [
+        [
+          "Bỏng nhiệt",
+          "Làm mát vùng bỏng bằng nước sạch mát chảy nhẹ khoảng 20 phút; giữ ấm phần cơ thể còn lại."
+        ],
+        [
+          "Che phủ nhẹ",
+          "Tháo đồ trang sức gần vùng bỏng nếu dễ tháo; không bóc quần áo dính da, không chọc bóng nước; che bằng vật liệu sạch không dính."
+        ],
+        [
+          "Chảy máu ngoài",
+          "Đeo găng nếu có; dùng gạc hoặc vải sạch ép trực tiếp liên tục. Không rút dị vật đang cắm; ép quanh và gọi cấp cứu."
+        ],
+        [
+          "Nghi gãy xương, chấn thương cột sống",
+          "Hạn chế di chuyển, giữ người ổn định; chỉ di chuyển khẩn cấp khi ở lại có nguy cơ trực tiếp, theo hướng dẫn cứu hộ."
+        ]
+      ],
+      "note": "Không bôi kem đánh răng, dầu, nước mắm hoặc chườm đá lên bỏng. Không cho người lơ mơ ăn, uống.",
+      "source": "TL02 • mục 4.3; NHS • Burns and scalds",
+      "label": [
+        "LÀM MÁT BỎNG • ÉP CẦM MÁU • GỌI 115",
+        "Tiếp tục theo dõi thở và đáp ứng đến khi y tế tiếp nhận."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Bàn giao nhanh,\nđủ thông tin thiết yếu.",
+      "lead": "Khi chỉ huy lực lượng Công an đến, báo cáo ngắn gọn và tiếp tục phối hợp.",
+      "items": [
+        [
+          "Người",
+          "Ai có thể còn bị kẹt, vị trí cuối cùng; số đã ra; người bị thương đang ở đâu; chưa xác định được ai."
+        ],
+        [
+          "Cháy và nguy hiểm",
+          "Cháy ở tầng/khu vực nào; hướng lan; bình gas, nhiên liệu, pin, hóa chất; nguy cơ sập, điện đã cắt hay chưa."
+        ],
+        [
+          "Đường và nước",
+          "Ngõ vào, cổng, lối tiếp cận, đường thoát; nguồn nước và vị trí xe có thể dừng."
+        ],
+        [
+          "Đã làm và lực lượng tại chỗ",
+          "Ai đang làm ở đâu, đã dùng phương tiện gì; báo việc còn dang dở, bàn giao chỉ huy và nhận nhiệm vụ tiếp theo."
+        ]
+      ],
+      "note": "Không đoán người đã thoát nếu chưa có thông tin. Dùng “chưa rõ” khi không biết, rồi nêu người có thể cung cấp.",
+      "source": "TL02 • mục 3.4.2, tr. 112–113; mục 4.1 • mẫu báo cáo vận dụng",
+      "label": [
+        "NGƯỜI → NGUY HIỂM → ĐƯỜNG, NƯỚC → ĐÃ LÀM",
+        "Một người báo cáo; người khác giữ đường tiếp cận thông."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "04 / THOÁT NẠN & CỨU NẠN",
+      "title": "Sau sự cố:\nổn định và phục hồi.",
+      "lead": "Tiếp tục làm theo chỉ huy; không cho người dân tự quay lại khu vực nguy hiểm.",
+      "items": [
+        [
+          "Bảo vệ hiện trường",
+          "Giữ ranh giới an toàn; không tự di chuyển đồ, đóng lại điện hoặc gas; cung cấp thông tin cho cơ quan chức năng."
+        ],
+        [
+          "Hỗ trợ người dân",
+          "Phối hợp y tế, chính quyền bố trí chỗ tạm, liên hệ người thân; hỗ trợ nhóm yếu thế."
+        ],
+        [
+          "Kiểm kê lực lượng, phương tiện",
+          "Xác định mọi người đã an toàn; thu hồi theo lệnh, kiểm tra, nạp và thay thế phương tiện đã dùng."
+        ],
+        [
+          "Rút kinh nghiệm",
+          "Ghi mốc phát hiện, gọi báo, triển khai; việc tốt, vướng mắc và người khắc phục. Cập nhật phương án, sơ đồ."
+        ]
+      ],
+      "note": "Chỉ trở lại hoặc khôi phục điện, gas sau khi được người có trách nhiệm xác định điều kiện an toàn.",
+      "source": "TL02 • mục 1.2.1.6; mục 1.2.2; mục 3.3–3.4",
+      "label": [
+        "BẢO VỆ • HỖ TRỢ • PHỤC HỒI • RÚT KINH NGHIỆM",
+        "Không chia sẻ hình ảnh tổn thương của người bị nạn."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "05 / TÌNH HUỐNG & CÔNG CỤ",
+      "title": "Tình huống:\ncháy khu để xe nhà trọ.",
+      "lead": "Ban đêm, khói từ tầng một tràn lên cầu thang; có tiếng gọi từ tầng hai.",
+      "items": [
+        [
+          "Người phát hiện",
+          "Hô báo, gọi 114, báo nhà trọ, tầng cháy và vị trí có người gọi; không lao vào khói."
+        ],
+        [
+          "Đầu mối tại địa bàn",
+          "Liên hệ chủ nhà và người chỉ huy theo phạm vi; cử người đón xe, mở đường; báo nguy cơ pin, điện, gas."
+        ],
+        [
+          "Người ở tầng trên",
+          "Nếu lối xuống có khói, lửa: không cố đi qua; đóng cửa ngăn khói, gọi 114 báo phòng, ra vị trí an toàn phát tín hiệu."
+        ],
+        [
+          "Đội dân phòng",
+          "Hỗ trợ người đã ra, đếm người, báo vị trí còn kẹt; chỉ chữa cháy ban đầu từ nơi an toàn khi đủ điều kiện."
+        ]
+      ],
+      "note": "Điểm cần nhớ: cháy tại cơ sở xác định chỉ huy theo quy định đối với cơ sở; tổ trưởng không tự mặc định thay người đứng đầu.",
+      "source": "TL02 • mục 3.4.2; mục 4.1–4.2 • tình huống vận dụng",
+      "label": [
+        "BÁO SỚM • KHÔNG XUYÊN KHÓI • CHỈ VỊ TRÍ NGƯỜI KẸT",
+        "Thảo luận: ai đón xe, ai tập hợp và đếm người?"
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "05 / TÌNH HUỐNG & CÔNG CỤ",
+      "title": "Tự kiểm tra:\nchọn phản ứng đúng.",
+      "lead": "Trao đổi theo cặp; nêu hành động đầu tiên và lý do.",
+      "items": [
+        [
+          "1 | Ổ cắm nóng, mùi khét",
+          "Ngừng sử dụng, ngắt nguồn khi an toàn, nhờ người có chuyên môn kiểm tra; không tiếp tục cắm hoặc tăng cỡ aptomat."
+        ],
+        [
+          "2 | Có người ngất dưới giếng",
+          "Ngăn người khác xuống, gọi 114, chỉ đường tiếp cận; không tự xuống dù có dây buộc hoặc mặt nạ lọc."
+        ],
+        [
+          "3 | Bình hết, lửa vẫn lan",
+          "Rút ra ngay theo lối an toàn, báo tình hình; không đi sâu để tìm thêm tài sản hoặc cố lấy bình khác trong khói."
+        ],
+        [
+          "4 | Chưa thấy một người tại tập kết",
+          "Báo ngay chỉ huy và 114 vị trí cuối cùng biết được; liên hệ kiểm chứng, không tự quay vào tìm."
+        ]
+      ],
+      "note": "Câu hỏi bổ sung: tại địa bàn mình, đầu mối, điểm tập kết và đường đón xe là ở đâu?",
+      "source": "TL02 • chương 2–4 • câu hỏi vận dụng",
+      "label": [
+        "PHÁT HIỆN → QUYẾT ĐỊNH → GIỮ AN TOÀN",
+        "Đáp án nằm ngay dưới từng tình huống."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "05 / TÌNH HUỐNG & CÔNG CỤ",
+      "title": "Bảng việc\nđể duy trì sẵn sàng.",
+      "lead": "Gợi ý tổ chức công việc; điều chỉnh theo kế hoạch địa phương và hướng dẫn từng phương tiện.",
+      "items": [
+        [
+          "Thường xuyên | Nhìn và nhắc",
+          "Lối ra, ngõ, cổng, điểm lấy nước thông thoáng; không có sạc chắn lối, nguồn lửa bỏ quên; kịp thời báo nguy cơ mới."
+        ],
+        [
+          "Theo lịch phân công | Đi địa bàn",
+          "Trưởng thôn, tổ trưởng và đội dân phòng trao đổi với hộ nguy cơ cao; theo dõi kết quả xử lý đã ghi nhận."
+        ],
+        [
+          "Theo lịch bảo quản | Kiểm tra dụng cụ",
+          "Bình, vòi, bơm, đèn, bảo hộ, sơ cứu; ghi tình trạng và bố trí sửa, nạp, thay thế."
+        ],
+        [
+          "Sau thay đổi hoặc sự cố | Cập nhật",
+          "Danh sách liên lạc, người cần hỗ trợ, đường vào, nguồn nước; phân công lại và tổ chức thực tập theo kế hoạch."
+        ]
+      ],
+      "note": "Mỗi việc có người phụ trách, người thay thế và kết quả cụ thể; không chỉ ghi “đã nhắc”.",
+      "source": "TL02 • mục 1.2; mục 2.3.3; mục 3.3 • bảng việc vận dụng",
+      "label": [
+        "AI PHỤ TRÁCH? • KHI NÀO? • ĐÃ XỬ LÝ XONG CHƯA?",
+        "Dùng cùng sổ theo dõi công việc của thôn, tổ dân phố."
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "05 / TÌNH HUỐNG & CÔNG CỤ",
+      "title": "Phiếu liên lạc\nvà phân công tại chỗ.",
+      "lead": "Ghi theo địa bàn sử dụng; đặt ở điểm trực và nơi lực lượng dễ tiếp cận.",
+      "items": [
+        [
+          "Địa bàn, địa chỉ, mốc đón xe",
+          "................................................................................\n................................................................................"
+        ],
+        [
+          "Đầu mối, người thay thế, số điện thoại",
+          "................................................................................\n................................................................................"
+        ],
+        [
+          "Công an cấp xã, y tế, điện lực",
+          "................................................................................\n................................................................................"
+        ],
+        [
+          "Người mở điểm phương tiện; nguồn nước; tập kết",
+          "................................................................................\n................................................................................"
+        ]
+      ],
+      "note": "Khẩn cấp: 114 (cháy, cứu nạn, cứu hộ) • 115 (cấp cứu). Danh sách người cần hỗ trợ được giữ riêng, giao đúng người có nhiệm vụ.",
+      "source": "Phiếu sử dụng tại địa bàn • cập nhật khi có thay đổi",
+      "label": [
+        "GỌI ĐƯỢC • GẶP ĐƯỢC • LẤY ĐƯỢC",
+        "Ghi ngày cập nhật: ........................................"
+      ],
+      "kind": "skill"
+    },
+    {
+      "section": "NGUỒN TÀI LIỆU",
+      "title": "Học cùng nhau.\nSẵn sàng cùng nhau.",
+      "lead": "Mở nguồn trong Mục lục điện tử; các tên nguồn trên trang PDF có thể bấm để truy cập.",
+      "items": [
+        [
+          "Tài liệu 02 | Nguồn chính",
+          "Trường Đại học PCCC & Cục Cảnh sát PCCC và CNCH, Hà Nội, 6/2025. Dành cho trưởng thôn, tổ trưởng tổ dân phố và thành viên đội dân phòng; 142 trang."
+        ],
+        [
+          "Bộ tài liệu C07 | Tra cứu theo chủ đề",
+          "TL02: chương 1 về trách nhiệm; chương 2 về phòng cháy và phương tiện; chương 3 về chữa cháy, phương án, chỉ huy; chương 4 về cứu nạn, sơ cứu."
+        ],
+        [
+          "AHA 2025 | Hồi sức người lớn",
+          "Adult Basic Life Support: nhận biết ngừng tim, gọi trợ giúp, ép tim, hỗ trợ hô hấp và dùng AED. Phạm vi hồi sức trong sổ tay là người lớn."
+        ],
+        [
+          "NHS | Bỏng và bỏng nước",
+          "Burns and scalds: làm mát, che phủ và nhận biết trường hợp cần cấp cứu. Đọc trước, thực hành cùng người hướng dẫn và phương án địa phương."
+        ]
+      ],
+      "note": "Nắm nguy cơ. Giữ lối thoát. Báo cháy sớm. Cứu người an toàn. Phối hợp đúng chỉ huy.",
+      "source": "Biên soạn 14/12/2026 • Sổ tay khu dân cư • 32 trang",
+      "label": [
+        "114  CHÁY, CỨU NẠN, CỨU HỘ",
+        "115  CẤP CỨU Y TẾ"
+      ],
+      "kind": "skill"
+    }
+  ]
+}
