@@ -1,0 +1,895 @@
+{
+  "title": "PCCC & CNCH trong in ấn công nghiệp",
+  "edition": "19/12/2026",
+  "sources": [
+    [
+      "Thư mục bộ tài liệu huấn luyện C07 năm 2025",
+      "https://drive.google.com/drive/folders/1maTekLyHGst_OPgJLP26lozRmzvDLnuR"
+    ],
+    [
+      "Tài liệu 07 — Huấn luyện, bồi dưỡng nghiệp vụ PCCC và CNCH dành cho người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ",
+      "https://drive.google.com/file/d/1BCc5vQbC2yd6A1O_Y5CLSl2qvOlgtnkz/view?usp=drivesdk"
+    ],
+    [
+      "Tài liệu 04 — Huấn luyện, bồi dưỡng nghiệp vụ PCCC và CNCH dành cho thành viên đội PCCC và CNCH cơ sở",
+      "https://drive.google.com/file/d/1a6G5ksruSUQHL-zdCV4I7DM2krEctJ7c/view?usp=drivesdk"
+    ],
+    [
+      "Tài liệu 03 — Huấn luyện, bồi dưỡng nghiệp vụ PCCC và CNCH dành cho người đứng đầu cơ sở và người được phân công thực hiện nhiệm vụ PCCC và CNCH tại cơ sở",
+      "https://drive.google.com/file/d/1IsgsIW0PzAl4ntrQJzutBvpUeU8EFfYx/view?usp=drivesdk"
+    ],
+    [
+      "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15 (hiệu lực từ 01/7/2025)",
+      "https://luatvietnam.vn/dat-dai/luat-phong-chay-chua-chay-va-cuu-nan-cuu-ho-2024-so-55-2024-qh15-379071-d1.html"
+    ],
+    [
+      "OSHA — Flammable liquids (29 CFR 1910.106, chất lỏng dễ cháy)",
+      "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.106"
+    ],
+    [
+      "OSHA — Machinery and machine guarding (29 CFR 1910.212, che chắn máy)",
+      "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+    ],
+    [
+      "OSHA — The control of hazardous energy (29 CFR 1910.147, cô lập năng lượng)",
+      "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+    ],
+    [
+      "OSHA — Permit-required confined spaces (29 CFR 1910.146, không gian hạn chế)",
+      "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146"
+    ],
+    [
+      "NFPA 30 — Flammable and Combustible Liquids Code (chất lỏng dễ cháy)",
+      "https://www.nfpa.org/codes-and-standards/nfpa-30-standard-development/30"
+    ],
+    [
+      "NFPA 77 — Recommended Practice on Static Electricity (tĩnh điện)",
+      "https://www.nfpa.org/codes-and-standards/nfpa-77-standard-development/77"
+    ],
+    [
+      "NFPA 86 — Standard for Ovens and Furnaces (lò sấy có hơi dung môi)",
+      "https://www.nfpa.org/codes-and-standards/nfpa-86-standard-development/86"
+    ],
+    [
+      "NFPA 652 — Standard on the Fundamentals of Combustible Dust (bụi dễ cháy)",
+      "https://www.nfpa.org/codes-and-standards/nfpa-652-standard-development/652"
+    ],
+    [
+      "AHA 2025 — Adult Basic Life Support",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+    ],
+    [
+      "NHS — Burns and scalds",
+      "https://www.nhs.uk/conditions/burns-and-scalds/"
+    ]
+  ],
+  "pages": [
+    {
+      "kind": "cover",
+      "section": "SỔ TAY CHUYÊN ĐỀ",
+      "title": "An toàn PCCC & CNCH\ntrong in ấn công nghiệp",
+      "lead": "Nhận diện nguy cơ cháy, nổ từ mực, dung môi, tĩnh điện và lò sấy; xử lý đúng khi có sự cố tại xưởng in.",
+      "items": [
+        [
+          "Dành cho người lao động xưởng in",
+          "Pha mực • Máy in • Lò sấy • Cán màng • Thành phẩm • Kho"
+        ],
+        [
+          "Kiểm soát hơi dung môi · Nối đất · Báo động sớm",
+          "Không để tia lửa gặp hơi dung môi. Không cứu người khi chưa bảo đảm an toàn."
+        ]
+      ],
+      "note": "114  Báo cháy, cứu nạn, cứu hộ     •     115  Cấp cứu y tế",
+      "source": "Biên soạn 19/12/2026 • Từ bộ tài liệu huấn luyện C07 & Trường Đại học PCCC, 6/2025",
+      "label": [
+        "AN TOÀN TỪ SỰ CHUẨN BỊ",
+        "Biết nguy cơ. Biết cách thoát. Biết gọi trợ giúp."
+      ]
+    },
+    {
+      "kind": "contents",
+      "section": "BẮT ĐẦU TỪ ĐÂY",
+      "title": "Bạn sẽ tìm thấy gì?",
+      "lead": "Mỗi trang là một việc cần nhớ. Đọc trước khi cần đến, thảo luận trong buổi giao ca.",
+      "items": [
+        [
+          "03–04 | Nhận diện nguy cơ",
+          "Vì sao xưởng in dễ cháy, nổ; bản đồ nguy cơ theo công đoạn."
+        ],
+        [
+          "05–13 | Phòng cháy theo khu vực",
+          "Mực, dung môi, tĩnh điện, máy in và lò sấy, giẻ lau, UV, cán màng, kho, hàn cắt, hệ thống PCCC."
+        ],
+        [
+          "14–18 | Khi có cháy, sự cố",
+          "Báo động, dừng máy; cháy máy in, lò sấy; tràn dung môi; chữa cháy ban đầu; cháy kho."
+        ],
+        [
+          "19–23 | Cứu nạn, cứu hộ & sơ cứu",
+          "Kẹt khe lô, máy xén; ngạt hơi dung môi; ngã, hàng đổ; bỏng; ngừng thở."
+        ],
+        [
+          "24–28 | Tổ chức & tự kiểm tra",
+          "Trách nhiệm; tình huống; bảng kiểm giao ca; nguồn tài liệu."
+        ]
+      ],
+      "note": "Chạm mũi tên hoặc vuốt để lật trang. Mở Mục lục để tìm nhanh; dùng Chế độ đọc khi cần chữ lớn, dùng PDF khi cần in.",
+      "source": "Hướng dẫn sử dụng flipbook",
+      "label": [
+        "ĐỌC • HIỂU • THỰC HÀNH",
+        "Liên kết nguồn có trong Mục lục › Nguồn tài liệu."
+      ]
+    },
+    {
+      "section": "01 / NHẬN DIỆN NGUY CƠ",
+      "title": "Vì sao xưởng in\ndễ cháy, nổ?",
+      "lead": "Hơi dung môi, nguồn nhiệt và tĩnh điện cùng có mặt trên một dây chuyền chạy tốc độ cao.",
+      "items": [
+        [
+          "Dung môi bay hơi liên tục",
+          "Mực in ống đồng, flexo, keo cán màng và dung dịch rửa lô thường chứa cồn, etyl axetat, toluen… Hơi của chúng dễ bắt lửa ở nhiệt độ thường."
+        ],
+        [
+          "Hơi dung môi nặng hơn không khí",
+          "Hơi lan sát sàn, tích tụ ở hố, rãnh, gầm máy, phòng kín và có thể bén tới nguồn lửa ở xa."
+        ],
+        [
+          "Nguồn gây cháy luôn ở gần",
+          "Tia lửa tĩnh điện trên màng, giấy chạy nhanh; lò sấy, đèn UV, IR; động cơ, tủ điện; ma sát ổ trục; công việc hàn cắt."
+        ],
+        [
+          "Khối lượng chất cháy lớn",
+          "Giấy cuộn, giấy tờ rời, màng nhựa, thành phẩm, bao bì, pallet gỗ, giẻ lau thấm mực: cháy lan nhanh, nhiều khói độc."
+        ]
+      ],
+      "note": "Mức nguy hiểm khác nhau giữa xưởng in offset, in ống đồng, in flexo, in kỹ thuật số và in bao bì màng. Hãy đọc phương án chữa cháy và phiếu an toàn hóa chất của chính cơ sở mình.",
+      "source": "TL07; TL04 • chương 2; NFPA 30",
+      "label": [
+        "HƠI DUNG MÔI • NGUỒN NHIỆT • TĨNH ĐIỆN",
+        "Không để tia lửa gặp hơi dung môi."
+      ]
+    },
+    {
+      "section": "01 / NHẬN DIỆN NGUY CƠ",
+      "title": "Bản đồ nguy cơ\ntheo công đoạn",
+      "lead": "Biết nơi mình làm việc có nguy cơ gì để phòng ngừa đúng chỗ.",
+      "items": [
+        [
+          "Kho mực, phòng pha mực",
+          "Thùng dung môi, mực, keo; sang chiết, khuấy trộn; hơi dung môi đậm đặc, tia lửa tĩnh điện khi rót."
+        ],
+        [
+          "Máy in, cụm sấy",
+          "Khay mực hở, lô quay nhanh, lò sấy hơi nóng hoặc khí đốt, ống hút bám mực khô; khe lô cuốn tay."
+        ],
+        [
+          "Chế bản, rửa lô, rửa bản",
+          "Dung môi rửa, giẻ lau thấm mực; hóa chất hiện bản, mạ trục ống đồng; đèn phơi bản, đèn UV."
+        ],
+        [
+          "Cán màng, ghép màng, hoàn thiện",
+          "Keo gốc dung môi, lô gia nhiệt; bụi giấy ở máy xén, cắt bế; dao xén, khuôn bế."
+        ],
+        [
+          "Kho giấy, kho thành phẩm",
+          "Giấy cuộn, kiện giấy xếp cao; màng bọc, pallet; xe nâng và khu sạc ắc quy."
+        ]
+      ],
+      "note": "Mỗi khu vực cần có nội quy, biển cấm lửa, phương tiện chữa cháy phù hợp và người phụ trách.",
+      "source": "TL07; TL03; NFPA 30, NFPA 86",
+      "label": [
+        "MỖI CÔNG ĐOẠN • MỘT NGUY CƠ RIÊNG",
+        "Phòng ngừa đúng chỗ, đúng người, đúng việc."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Mực, dung môi:\nkho và phòng pha",
+      "lead": "Nơi tập trung nhiều chất lỏng dễ cháy nhất trong xưởng in.",
+      "items": [
+        [
+          "Chỉ để lượng đủ dùng tại máy",
+          "Lượng lớn để trong kho riêng, thông gió tốt; tại máy chỉ để lượng dùng trong ca, trong thùng kín có nhãn."
+        ],
+        [
+          "Đậy kín, có nhãn, có gờ chắn tràn",
+          "Đậy nắp ngay sau khi lấy; khay hứng, gờ chắn tràn và vật liệu thấm hút để sẵn; không để thùng hở qua đêm."
+        ],
+        [
+          "Sang chiết đúng cách",
+          "Rót ở khu vực quy định, có hút hơi; nối đất và nối đẳng thế thùng rót với thùng nhận; dùng can, phễu kim loại phù hợp."
+        ],
+        [
+          "Cấm mọi nguồn lửa",
+          "Không hút thuốc, không dùng điện thoại, quạt, đèn, dụng cụ điện không phòng nổ trong phòng pha; không đặt gần lò sấy, tủ điện."
+        ]
+      ],
+      "note": "Đọc phiếu an toàn hóa chất (SDS) trước khi dùng loại mực, dung môi mới. SDS phải có tại nơi làm việc và đưa cho lực lượng chữa cháy khi có sự cố.",
+      "source": "TL07; NFPA 30; OSHA 29 CFR 1910.106",
+      "label": [
+        "ĐẬY KÍN • NỐI ĐẤT • CẤM LỬA",
+        "Kho riêng cho lượng lớn, tại máy chỉ đủ dùng."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Tĩnh điện: tia lửa\nkhông nhìn thấy",
+      "lead": "Màng nhựa, giấy chạy qua lô tốc độ cao và dung môi chảy trong ống đều sinh tĩnh điện.",
+      "items": [
+        [
+          "Nối đất máy và thùng chứa",
+          "Khung máy, lô, khay mực, thùng dung môi, bồn rửa đều phải được nối đất; kiểm tra dây nối đất không đứt, lỏng."
+        ],
+        [
+          "Duy trì thanh khử tĩnh điện",
+          "Thanh khử tĩnh điện, chổi đồng tại vị trí ra cuộn, vào cụm in phải sạch, đúng vị trí, hoạt động bình thường."
+        ],
+        [
+          "Không dùng thùng nhựa thường",
+          "Không rót, chứa dung môi bằng xô, can nhựa không chống tĩnh điện; không lau máy đang chạy bằng giẻ khô."
+        ],
+        [
+          "Trang phục và sàn phù hợp",
+          "Mặc trang phục, giày chống tĩnh điện theo quy định; giữ độ ẩm không khí theo khuyến cáo của cơ sở."
+        ]
+      ],
+      "note": "Bị điện giật nhẹ khi chạm vào cuộn màng là dấu hiệu tĩnh điện tích tụ. Báo ngay trưởng ca, bảo dưỡng; không tiếp tục chạy máy có hơi dung môi.",
+      "source": "TL07; NFPA 77",
+      "label": [
+        "NỐI ĐẤT • KHỬ TĨNH ĐIỆN",
+        "Một tia lửa nhỏ đủ đốt cháy hơi dung môi."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Máy in ống đồng,\nflexo và lò sấy",
+      "lead": "Lò sấy làm dung môi bay hơi nhanh: quạt hút phải luôn mang hơi đi.",
+      "items": [
+        [
+          "Quạt hút chạy trước, nhiệt vào sau",
+          "Khóa liên động không cho cấp nhiệt khi quạt hút, quạt cấp gió chưa chạy. Không tự ý nối tắt, vô hiệu hóa khóa liên động."
+        ],
+        [
+          "Giữ nồng độ hơi dưới ngưỡng",
+          "Vận hành đúng tốc độ, lượng mực theo thiết kế lò sấy; báo ngay khi đầu đo hơi dung môi cảnh báo."
+        ],
+        [
+          "Vệ sinh ống hút, lò sấy",
+          "Mực khô, màng vụn, bụi bám trong lò, ống hút là chất cháy: vệ sinh theo lịch khi đã dừng máy, cô lập năng lượng."
+        ],
+        [
+          "Xử lý màng đứt, quấn lô",
+          "Màng, giấy đứt quấn lô hoặc rơi vào lò sấy có thể bốc cháy: dừng máy theo quy trình trước khi gỡ."
+        ]
+      ],
+      "note": "Mùi dung môi nồng bất thường quanh máy là dấu hiệu hút hơi kém. Báo trưởng ca; không bật, tắt thiết bị điện tại chỗ.",
+      "source": "TL07; TL04 • chương 2; NFPA 86",
+      "label": [
+        "HÚT HƠI • KHÓA LIÊN ĐỘNG • SẠCH LÒ",
+        "Không cấp nhiệt khi quạt hút chưa chạy."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Giẻ lau, rửa lô,\nrửa bản",
+      "lead": "Giẻ lau thấm mực, dung môi là nguồn gây cháy thường bị xem nhẹ.",
+      "items": [
+        [
+          "Thùng kim loại có nắp tự đóng",
+          "Bỏ giẻ đã dùng vào thùng kim loại có nắp tự đóng; không vứt vào thùng rác thường, không để trên máy, trên bàn."
+        ],
+        [
+          "Đề phòng giẻ tự bốc cháy",
+          "Giẻ thấm mực, dầu gốc dầu thực vật có thể tự nóng lên và bốc cháy khi để thành đống. Đổ bỏ cuối mỗi ca về nơi quy định."
+        ],
+        [
+          "Rửa lô, rửa bản đúng quy trình",
+          "Ưu tiên hệ thống rửa tự động hoặc dung dịch rửa ít bay hơi; chỉ lấy lượng vừa đủ, dùng bình xịt, can an toàn có nắp."
+        ],
+        [
+          "Tránh hơi dung môi khi rửa",
+          "Bật hút hơi; không rửa gần lò sấy, đèn UV đang nóng; mang găng, kính, khẩu trang lọc hơi hữu cơ theo SDS."
+        ]
+      ],
+      "note": "Không phơi giẻ lau thấm dung môi để làm khô ở gần nguồn nhiệt hoặc dưới nắng.",
+      "source": "TL07; TL04 • chương 2; NFPA 30",
+      "label": [
+        "GIẺ BẨN • THÙNG KIM LOẠI • ĐỔ MỖI CA",
+        "Không để giẻ lau thành đống."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "In offset, sấy UV\nvà bột phun",
+      "lead": "In tờ rời và in nhanh dùng ít dung môi hơn nhưng vẫn có nguồn nhiệt và bụi.",
+      "items": [
+        [
+          "Đèn UV, IR rất nóng",
+          "Giấy kẹt, giấy dừng dưới đèn có thể cháy. Kiểm tra cửa chắn, quạt làm mát; dừng đèn khi máy dừng theo quy trình."
+        ],
+        [
+          "Bột phun chống dính",
+          "Bột bám trên máy, máng cáp, dầm mái là chất cháy dạng bụi: vệ sinh bằng máy hút, hạn chế thổi khí nén."
+        ],
+        [
+          "Dung dịch làm ẩm, chất tẩy rửa",
+          "Một số dung dịch chứa cồn hoặc dung môi: bảo quản kín, có nhãn; dùng theo hướng dẫn của nhà sản xuất."
+        ],
+        [
+          "Máy in kỹ thuật số, máy nhiệt",
+          "Không che khe thông gió; thiết bị nhiệt, cụm sấy, bộ nguồn được bảo dưỡng; không để giấy vụn tích tụ."
+        ]
+      ],
+      "note": "Đèn UV sinh khí ôzôn và tia UV gây hại mắt, da. Không tháo cửa chắn, không nhìn trực tiếp vào đèn.",
+      "source": "TL07; NFPA 652",
+      "label": [
+        "MÁT ĐÈN • SẠCH BỘT • KHÔNG KẸT GIẤY",
+        "Giấy dừng dưới đèn nóng có thể bốc cháy."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Cán màng, ghép màng\nvà hoàn thiện",
+      "lead": "Keo gốc dung môi, lô gia nhiệt và bụi giấy ở khu thành phẩm.",
+      "items": [
+        [
+          "Keo gốc dung môi như mực",
+          "Đậy kín khay keo, bật hút hơi, nối đất máng keo và thùng chứa; không để keo tràn, nhỏ xuống sàn."
+        ],
+        [
+          "Lô gia nhiệt, máy ép nhiệt",
+          "Đúng nhiệt độ cài đặt; không để giấy, màng vụn chạm bề mặt nóng; báo ngay khi bộ điều nhiệt hoạt động bất thường."
+        ],
+        [
+          "Bụi giấy ở máy xén, cắt bế",
+          "Thu gom giấy vụn, rẻo giấy hằng ngày; vệ sinh hệ thống hút bụi, túi lọc; không để bụi phủ động cơ, đèn."
+        ],
+        [
+          "Thành phẩm chờ giao",
+          "Xếp đúng khu vực, không lấn lối thoát nạn, không che tủ chữa cháy, nút báo cháy."
+        ]
+      ],
+      "note": "Lớp bụi giấy mịn tích tụ trên cao có thể làm lửa chạy nhanh trên bề mặt. Việc đánh giá nguy cơ bụi cần do người có chuyên môn thực hiện.",
+      "source": "TL07; NFPA 652; NFPA 77",
+      "label": [
+        "KÍN KEO • SẠCH BỤI • THÔNG LỐI",
+        "Keo cán màng nguy hiểm như dung môi."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Kho giấy, màng\nvà thành phẩm",
+      "lead": "Giấy cuộn, kiện giấy, màng nhựa xếp cao: lửa lan lên cao rất nhanh.",
+      "items": [
+        [
+          "Xếp đúng thiết kế",
+          "Đúng chiều cao, khoảng cách tới đầu phun chữa cháy và đèn; chia lô, chừa lối đi theo phương án đã được duyệt."
+        ],
+        [
+          "Giữ lối đi, cửa thoát nạn",
+          "Không để hàng lấn lối đi, cửa thoát nạn, họng nước, tủ điện; không che đầu phun, đầu báo cháy."
+        ],
+        [
+          "Tách kho mực khỏi kho giấy",
+          "Không để thùng mực, dung môi, keo chung với giấy, màng, thành phẩm."
+        ],
+        [
+          "Sạc xe nâng tách biệt",
+          "Sạc ắc quy tại khu riêng, thông gió, có phương tiện chữa cháy; không sạc xe giữa các dãy hàng."
+        ]
+      ],
+      "note": "Màng nhựa cháy tạo khói đen dày, độc và nhỏ giọt lửa. Khi kho có khói: thoát ra, không đi sâu vào các dãy hàng.",
+      "source": "TL07; TL04 • chương 2; TL03",
+      "label": [
+        "ĐÚNG CHIỀU CAO • THÔNG LỐI ĐI",
+        "Không che đầu phun, đầu báo cháy."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Hàn cắt, sửa chữa\nvà điện",
+      "lead": "Sửa chữa máy in thường diễn ra gần mực, dung môi và giấy.",
+      "items": [
+        [
+          "Có giấy phép làm việc nóng",
+          "Hàn, cắt, mài trong xưởng in phải được cho phép; xác định phạm vi, thời gian, người chịu trách nhiệm."
+        ],
+        [
+          "Dọn sạch chất cháy, đo hơi",
+          "Di dời mực, dung môi, giẻ lau, giấy; đậy kín khay mực; đo hơi dung môi nếu quy trình yêu cầu trước khi bắt đầu."
+        ],
+        [
+          "Bố trí người canh lửa",
+          "Chuẩn bị bình chữa cháy; người canh lửa ở lại kiểm tra cả sau khi kết thúc theo thời gian quy định."
+        ],
+        [
+          "Điện đúng chuẩn khu vực",
+          "Khu có hơi dung môi dùng thiết bị điện phòng nổ đúng thiết kế; không câu, nối điện tạm, không dùng ổ cắm kéo dài."
+        ]
+      ],
+      "note": "Không kết thúc công việc nóng khi chưa kiểm tra kỹ khu vực xung quanh, tầng dưới và các khe hở sàn.",
+      "source": "TL07 • chương 2; TL04 • mục 2.3.1",
+      "label": [
+        "CÓ PHÉP • DỌN SẠCH • CANH LỬA",
+        "Kiểm tra lại sau khi kết thúc công việc."
+      ]
+    },
+    {
+      "section": "02 / PHÒNG CHÁY",
+      "title": "Hệ thống PCCC\nluôn sẵn sàng",
+      "lead": "Hệ thống chỉ bảo vệ được xưởng in khi không bị che chắn, khóa van hay bỏ quên.",
+      "items": [
+        [
+          "Chữa cháy tự động",
+          "Không che đầu phun, không tự ý khóa van, tắt bơm; hệ thống chữa cháy tại máy in, lò sấy được kiểm tra, bảo dưỡng."
+        ],
+        [
+          "Báo cháy, đầu đo hơi dung môi",
+          "Không che đầu báo, không vô hiệu hóa vùng báo cháy hay đầu đo; báo ngay khi hệ thống báo lỗi."
+        ],
+        [
+          "Bình chữa cháy, họng nước",
+          "Đúng loại cho chất lỏng dễ cháy và thiết bị điện; đúng vị trí, dễ lấy, còn áp suất, còn hạn kiểm tra."
+        ],
+        [
+          "Nút dừng khẩn cấp, van khóa",
+          "Biết vị trí nút dừng máy, cầu dao, van khóa khí đốt và dung môi; không để hàng hóa che chắn."
+        ]
+      ],
+      "note": "Khi phải tạm ngừng một phần hệ thống để sửa chữa: thông báo, bố trí biện pháp thay thế và khôi phục ngay khi xong việc.",
+      "source": "TL03; TL04 • chương 3",
+      "label": [
+        "KHÔNG CHE • KHÔNG KHÓA • KHÔNG BỎ QUÊN",
+        "Kiểm tra, bảo dưỡng theo quy định."
+      ]
+    },
+    {
+      "section": "03 / KHI CÓ CHÁY, SỰ CỐ",
+      "title": "Phát hiện cháy\ntrong xưởng in",
+      "lead": "Báo động sớm quan trọng hơn cố dập lửa một mình.",
+      "items": [
+        [
+          "Báo động ngay",
+          "Hô to, nhấn nút báo cháy, báo trưởng ca; nói chính xác máy, khu vực và loại chất đang cháy."
+        ],
+        [
+          "Gọi 114 và đội PCCC cơ sở",
+          "Gọi 114 từ nơi an toàn; cử người đón xe chữa cháy ở cổng, chỉ vị trí kho mực, dung môi."
+        ],
+        [
+          "Dừng máy theo quy trình khẩn cấp",
+          "Người được phân công dừng dây chuyền, ngắt nhiệt lò sấy, khí đốt, điện, bơm mực khi thao tác an toàn."
+        ],
+        [
+          "Sơ tán và kiểm đếm",
+          "Theo lối thoát nạn đến điểm tập kết; kiểm đếm, báo ngay người còn thiếu và vị trí cuối cùng."
+        ]
+      ],
+      "note": "Các việc cần làm đồng thời theo phân công trong phương án chữa cháy của cơ sở. Không quay lại lấy đồ hoặc cố cứu hàng hóa.",
+      "source": "TL04 • chương 3, mục 4.1.2; TL03",
+      "label": [
+        "BÁO ĐỘNG • GỌI 114 • DỪNG MÁY",
+        "Làm theo phân công trong phương án."
+      ]
+    },
+    {
+      "section": "03 / KHI CÓ CHÁY, SỰ CỐ",
+      "title": "Cháy tại máy in,\nlò sấy",
+      "lead": "Lửa có thể chạy theo màng, giấy đang chạy và chui vào ống hút hơi dung môi.",
+      "items": [
+        [
+          "Dừng máy, ngắt nhiệt",
+          "Nhấn dừng khẩn cấp; ngắt cấp nhiệt, khí đốt cho lò sấy; dừng bơm mực, đóng nắp khay mực nếu an toàn."
+        ],
+        [
+          "Kích hoạt hệ thống chữa cháy tại máy",
+          "Nếu máy có hệ thống chữa cháy cục bộ, người được phân công kích hoạt theo hướng dẫn; rời khu vực khi xả khí."
+        ],
+        [
+          "Cháy nhỏ ở khay mực, giẻ lau",
+          "Dùng bình chữa cháy phù hợp cho chất lỏng dễ cháy; phun vào gốc lửa, không làm mực bắn, loang."
+        ],
+        [
+          "Cháy trong lò sấy, ống hút",
+          "Không mở cửa lò sấy đang cháy; báo đội PCCC cơ sở, 114; kiểm tra các vị trí ống hút đi qua."
+        ]
+      ],
+      "note": "Không phun nước vào thiết bị đang mang điện. Không đứng sát lô đang quay; luôn giữ đường rút lui phía sau.",
+      "source": "TL04 • mục 3.1.4, 3.2; TL07; NFPA 86",
+      "label": [
+        "DỪNG MÁY • NGẮT NHIỆT • GIỮ LỐI LUI",
+        "Ngăn lửa lan theo màng và ống hút."
+      ]
+    },
+    {
+      "section": "03 / KHI CÓ CHÁY, SỰ CỐ",
+      "title": "Tràn đổ mực,\ndung môi",
+      "lead": "Vết tràn dung môi tạo đám mây hơi dễ cháy lan rộng hơn vết loang trên sàn.",
+      "items": [
+        [
+          "Loại bỏ nguồn gây cháy",
+          "Dừng công việc nóng, máy gần đó; không bật, tắt công tắc, không dùng điện thoại tại vùng hơi."
+        ],
+        [
+          "Cảnh báo, cách ly khu vực",
+          "Hô hoán, báo trưởng ca; không cho người, xe nâng đi qua; mở thông gió, bật hút hơi nếu an toàn."
+        ],
+        [
+          "Ngăn tràn, thấm hút",
+          "Người được huấn luyện mang bảo hộ theo SDS dùng vật liệu thấm hút, gờ chắn; không để chảy vào cống, rãnh."
+        ],
+        [
+          "Thu gom an toàn",
+          "Cho vật liệu đã thấm vào thùng kim loại có nắp, có nhãn; xử lý như chất thải nguy hại."
+        ]
+      ],
+      "note": "Tràn lượng lớn, có người bị ngấm hóa chất hoặc ngửi thấy hơi nồng: rời khu vực, tập kết ở đầu hướng gió và gọi 114.",
+      "source": "TL07; TL04 • chương 4; NFPA 30",
+      "label": [
+        "KHÔNG TIA LỬA • CÁCH LY • THẤM HÚT",
+        "Không để dung môi chảy vào cống."
+      ]
+    },
+    {
+      "section": "03 / CHỮA CHÁY BAN ĐẦU",
+      "title": "Chữa cháy ban đầu\nđúng loại",
+      "lead": "Chọn phương tiện đúng loại đám cháy, đúng điều kiện an toàn.",
+      "items": [
+        [
+          "Mực, dung môi, keo đang cháy",
+          "Dùng bình bột, bình bọt hoặc bình CO₂ theo nhãn cho chất lỏng dễ cháy; không phun tia nước thẳng làm cháy lan."
+        ],
+        [
+          "Khay, thùng nhỏ bốc cháy",
+          "Đậy nắp, chăn chữa cháy nếu tiếp cận an toàn để cắt ôxy; không bưng, xách thùng đang cháy."
+        ],
+        [
+          "Tủ điện, động cơ",
+          "Ngắt điện an toàn trước; dùng bình có chỉ dẫn cho thiết bị điện như bình bột, bình CO₂."
+        ],
+        [
+          "Giấy, bìa, pallet",
+          "Họng nước vách tường, bình chữa cháy phù hợp; làm ướt kỹ chỗ cháy âm ỉ trong kiện giấy."
+        ]
+      ],
+      "note": "Chỉ chữa cháy ban đầu khi đã được hướng dẫn, đám cháy còn nhỏ và có đường thoát phía sau. Lửa lan nhanh, khói dày: rút lui ngay.",
+      "source": "TL04 • mục 3.1.4, 3.2.1; tr. 92–106",
+      "label": [
+        "ĐÚNG PHƯƠNG TIỆN • ĐÚNG LOẠI CHÁY",
+        "Luôn giữ đường rút lui phía sau."
+      ]
+    },
+    {
+      "section": "03 / KHI CÓ CHÁY, SỰ CỐ",
+      "title": "Cháy kho giấy,\nkho thành phẩm",
+      "lead": "Đám cháy kho phát triển nhanh, nhiều khói độc và khó tiếp cận.",
+      "items": [
+        [
+          "Không vào kho đầy khói",
+          "Thoát ra ngoài, đóng cửa nếu an toàn. Không đi sâu vào dãy hàng để tìm nguồn cháy."
+        ],
+        [
+          "Để hệ thống chữa cháy hoạt động",
+          "Không khóa van, không tắt bơm chữa cháy khi chưa có lệnh của người chỉ huy chữa cháy."
+        ],
+        [
+          "Cung cấp thông tin cho chỉ huy",
+          "Vị trí cháy, loại hàng, chiều cao xếp, người còn bên trong; mực, dung môi, bình khí, ắc quy trong kho."
+        ],
+        [
+          "Đề phòng cháy âm ỉ và đổ sập",
+          "Kiện giấy có thể còn cháy bên trong; cuộn giấy ướt có thể đổ. Tiếp tục theo dõi sau khi dập lửa."
+        ]
+      ],
+      "note": "Thoát nạn trong khói: cúi thấp, che mũi miệng, men theo tường về phía lối ra; đóng cửa sau lưng nếu được để làm chậm khói.",
+      "source": "TL04 • chương 3; TL03",
+      "label": [
+        "THOÁT RA • BÁO TIN • ĐỀ PHÒNG ĐỔ SẬP",
+        "Không đi sâu vào dãy hàng có khói."
+      ]
+    },
+    {
+      "section": "04 / CỨU NẠN, CỨU HỘ",
+      "title": "Kẹt tay vào khe lô,\nmáy xén",
+      "lead": "Khe giữa hai lô in, lô cán màng, dao xén và khuôn bế có thể gây thương tích nặng trong tích tắc.",
+      "items": [
+        [
+          "Dừng máy khẩn cấp",
+          "Nhấn nút dừng khẩn cấp gần nhất; hô hoán, báo trưởng ca. Không kéo người ra khi máy còn chạy."
+        ],
+        [
+          "Cô lập năng lượng",
+          "Ngắt điện, khí nén, thủy lực, nhiệt; khóa, treo biển để máy không thể khởi động lại trong lúc cứu."
+        ],
+        [
+          "Không tự ý quay ngược lô",
+          "Mở khe lô, nâng dao xén chỉ theo chỉ dẫn của người có chuyên môn để tránh gây thêm tổn thương."
+        ],
+        [
+          "Gọi 114, 115 và sơ cứu",
+          "Cầm máu bằng ép trực tiếp; giữ ấm, trấn an, theo dõi thở; chuẩn bị thông tin cho lực lượng cứu nạn."
+        ]
+      ],
+      "note": "Phòng ngừa: không tháo che chắn, không vô hiệu hóa cảm biến, nút hai tay; không lau lô, luồn giấy khi máy chạy nếu quy trình không cho phép; không mặc đồ rộng, đeo trang sức.",
+      "source": "TL04 • mục 4.3; OSHA 29 CFR 1910.212, 1910.147",
+      "label": [
+        "DỪNG MÁY • CÔ LẬP • GỌI CỨU NẠN",
+        "Không cứu khi máy còn có thể chuyển động."
+      ]
+    },
+    {
+      "section": "04 / CỨU NẠN, CỨU HỘ",
+      "title": "Ngạt hơi dung môi\ntrong không gian kín",
+      "lead": "Bồn mực, bồn thu hồi dung môi, hố máy, phòng pha kín có thể thiếu ôxy hoặc đậm đặc hơi độc.",
+      "items": [
+        [
+          "Chỉ vào khi có giấy phép",
+          "Đo ôxy, hơi dễ cháy, hơi độc trước và trong khi làm việc; thông gió liên tục; người giám sát luôn ở bên ngoài."
+        ],
+        [
+          "Không lao vào cứu",
+          "Người gục trong vùng hơi dung môi đậm đặc: người cứu cũng sẽ gục. Báo động, gọi 114 và 115."
+        ],
+        [
+          "Cứu từ bên ngoài",
+          "Kéo bằng dây an toàn, tời đã nối sẵn; tăng thông gió nếu làm được từ bên ngoài, không tạo tia lửa."
+        ],
+        [
+          "Chỉ người được huấn luyện vào cứu",
+          "Có thiết bị thở độc lập, dây cứu sinh, người hỗ trợ bên ngoài; làm theo chỉ huy cứu nạn."
+        ]
+      ],
+      "note": "Chóng mặt, buồn ngủ, đau đầu khi làm việc với dung môi là dấu hiệu hít phải hơi: rời ra nơi thoáng khí ngay và báo người giám sát.",
+      "source": "TL04 • chương 4; OSHA 29 CFR 1910.146",
+      "label": [
+        "KHÔNG LAO VÀO • CỨU TỪ BÊN NGOÀI",
+        "Người cứu không trở thành nạn nhân."
+      ]
+    },
+    {
+      "section": "04 / CỨU NẠN, CỨU HỘ",
+      "title": "Ngã cao, cuộn giấy đổ,\nxe nâng",
+      "lead": "Tai nạn thường gặp tại sàn thao tác máy in, kho giấy và khu bốc xếp.",
+      "items": [
+        [
+          "Ngã từ sàn thao tác, cầu thang máy",
+          "Gọi trợ giúp; bảo đảm khu vực an toàn; không tự di chuyển người bị nạn nếu không có nguy hiểm tức thì."
+        ],
+        [
+          "Bị cuộn giấy, kiện hàng đè",
+          "Cảnh báo, chèn giữ hàng hóa xung quanh trước; dùng thiết bị nâng phù hợp, phối hợp nhiều người để nâng."
+        ],
+        [
+          "Va chạm xe nâng",
+          "Dừng xe, hạ càng, tắt máy; giữ nguyên tư thế người bị nạn nếu nghi chấn thương cột sống; gọi 115."
+        ],
+        [
+          "Bảo vệ hiện trường",
+          "Giữ khu vực an toàn cho người cứu; cử người đón xe cứu thương, cung cấp thông tin cho nhân viên y tế."
+        ]
+      ],
+      "note": "Không di chuyển người nghi chấn thương cột sống, gãy xương khi không có nguy hiểm tức thì. Không tự nắn chỉnh xương.",
+      "source": "TL04 • mục 4.3.1–4.3.2",
+      "label": [
+        "AN TOÀN HIỆN TRƯỜNG • GỌI 115",
+        "Hạn chế di chuyển người bị chấn thương."
+      ]
+    },
+    {
+      "section": "04 / SƠ CẤP CỨU",
+      "title": "Bỏng nhiệt,\nbỏng hóa chất",
+      "lead": "Làm mát hoặc rửa sạch ngay; chậm trễ làm tổn thương sâu hơn.",
+      "items": [
+        [
+          "Bỏng do lô nóng, lửa",
+          "Rời nguồn nhiệt; cho nước mát chảy nhẹ lên vùng bỏng khoảng 20 phút; tháo nhẫn, đồng hồ trước khi sưng."
+        ],
+        [
+          "Quần áo thấm dung môi bén lửa",
+          "Dừng lại, nằm xuống, lăn để dập lửa hoặc trùm chăn chữa cháy; sau đó làm mát vùng bỏng."
+        ],
+        [
+          "Mực, dung môi, hóa chất vào mắt",
+          "Rửa ngay tại vòi rửa mắt, giữ mí mắt mở, rửa liên tục; tháo kính áp tròng nếu dễ tháo; đến cơ sở y tế."
+        ],
+        [
+          "Gọi 115, mang theo SDS",
+          "Cởi quần áo nhiễm hóa chất, rửa da bằng nước sạch; cung cấp tên hóa chất, phiếu an toàn cho nhân viên y tế."
+        ]
+      ],
+      "note": "Không bôi kem đánh răng, dầu mỡ hay thuốc dân gian. Không dùng dung môi để lau mực trên da.",
+      "source": "TL04 • mục 4.3.2; đối chiếu NHS, Burns and scalds",
+      "label": [
+        "NƯỚC MÁT • RỬA LIÊN TỤC • GỌI 115",
+        "Không lau mực trên da bằng dung môi."
+      ]
+    },
+    {
+      "section": "04 / SƠ CẤP CỨU",
+      "title": "Ngạt khí,\nngừng thở",
+      "lead": "Người lớn không đáp ứng, không thở bình thường: hành động ngay.",
+      "items": [
+        [
+          "Bảo đảm an toàn trước",
+          "Chỉ tiếp cận khi đã ra khỏi vùng hơi dung môi hoặc khi có thiết bị thở; đưa người bị nạn ra nơi thoáng khí."
+        ],
+        [
+          "Kiểm tra và gọi giúp",
+          "Gọi, vỗ vai; kiểm tra thở không quá 10 giây. Gọi 115, bật loa ngoài, nhờ người lấy máy AED nếu có."
+        ],
+        [
+          "Ép tim đúng kỹ thuật",
+          "Giữa ngực, 100–120 lần/phút, sâu khoảng 5–6 cm; để ngực nở lại hoàn toàn, hạn chế ngừng ép."
+        ],
+        [
+          "Phối hợp theo khả năng",
+          "Đã học: 30 ép, 2 thổi. Chưa học: ép ngực liên tục theo hướng dẫn của 115; dùng AED theo lời máy."
+        ]
+      ],
+      "note": "Người bị ngạt khí cần được thổi ngạt nếu bạn đã được huấn luyện; dùng mặt nạ thổi ngạt có van một chiều nếu có. Tiếp tục đến khi nhân viên y tế tiếp nhận.",
+      "source": "TL04 • mục 4.3.2; đối chiếu AHA 2025 Adult Basic Life Support",
+      "label": [
+        "100–120 LẦN/PHÚT • SÂU 5–6 CM",
+        "Hồi sinh tim phổi cho người lớn."
+      ]
+    },
+    {
+      "section": "05 / TỔ CHỨC & THỰC HÀNH",
+      "title": "Trách nhiệm của cơ sở\nvà người lao động",
+      "lead": "An toàn PCCC là việc của mọi người, mỗi ca, mỗi ngày.",
+      "items": [
+        [
+          "Người đứng đầu cơ sở",
+          "Chịu trách nhiệm tổ chức PCCC và CNCH: nội quy, phân công, trang bị phương tiện, kiểm tra, khắc phục nguy cơ."
+        ],
+        [
+          "Đội PCCC và CNCH cơ sở",
+          "Được huấn luyện nghiệp vụ; trực theo ca; sẵn sàng chữa cháy ban đầu, cứu người, phối hợp với lực lượng chuyên nghiệp."
+        ],
+        [
+          "Phương án và thực tập",
+          "Có phương án chữa cháy, cứu nạn cho khu pha mực, máy in, kho; thực tập định kỳ, rút kinh nghiệm sau mỗi lần."
+        ],
+        [
+          "Mỗi người lao động",
+          "Chấp hành nội quy; biết lối thoát, điểm tập kết, nút dừng khẩn cấp, bình chữa cháy gần nhất; báo ngay nguy cơ phát hiện được."
+        ]
+      ],
+      "note": "Thực hiện theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15, các văn bản hướng dẫn và phương án đã được phê duyệt của cơ sở.",
+      "source": "TL03; TL04; Luật PCCC và CNCH 2024",
+      "label": [
+        "MỖI CA • MỖI NGƯỜI • MỖI NGÀY",
+        "Biết việc, nhớ việc, làm đúng việc."
+      ]
+    },
+    {
+      "section": "05 / TỰ KIỂM TRA",
+      "title": "Bạn sẽ làm gì?",
+      "lead": "Đọc tình huống, tự chọn cách xử lý rồi so với gợi ý.",
+      "items": [
+        [
+          "Chạm cuộn màng thấy điện giật nhẹ",
+          "Báo trưởng ca, bảo dưỡng kiểm tra nối đất, thanh khử tĩnh điện. Không tiếp tục chạy máy có hơi dung môi."
+        ],
+        [
+          "Cuối ca, giẻ lau thấm mực đầy trên bàn máy",
+          "Cho vào thùng kim loại có nắp tự đóng, đổ về nơi quy định. Không vứt vào thùng rác thường."
+        ],
+        [
+          "Khay mực bốc cháy nhỏ khi máy đang chạy",
+          "Báo động, dừng máy khẩn cấp; dùng bình phù hợp cho chất lỏng dễ cháy nếu an toàn. Không dùng tia nước."
+        ],
+        [
+          "Đồng nghiệp gục trong bồn thu hồi dung môi",
+          "Không lao vào. Báo động, gọi 114, 115; cứu từ bên ngoài bằng dây, tời đã nối sẵn."
+        ],
+        [
+          "Bàn tay bị cuốn vào khe lô",
+          "Nhấn dừng khẩn cấp, cô lập năng lượng; không quay ngược lô; gọi 114, 115."
+        ]
+      ],
+      "note": "Thảo luận các tình huống này trong buổi giao ca hoặc huấn luyện để thống nhất cách làm theo phương án của cơ sở.",
+      "source": "Tình huống vận dụng • TL04; TL07",
+      "label": [
+        "BẠN ĐÃ SẴN SÀNG?",
+        "Nhớ kỹ điều kiện an toàn trước khi làm."
+      ]
+    },
+    {
+      "section": "05 / ÁP DỤNG MỖI CA",
+      "title": "Bảng kiểm trước\nkhi giao ca",
+      "lead": "Năm câu hỏi ngắn để ca sau nhận một dây chuyền in an toàn.",
+      "items": [
+        [
+          "Mực, dung môi, keo đã đậy kín?",
+          "Khay mực, thùng chứa có nắp, có nhãn; lượng tại máy chỉ đủ dùng; không có vết tràn đổ."
+        ],
+        [
+          "Giẻ lau, rác thải đã thu gom?",
+          "Giẻ bẩn trong thùng kim loại có nắp; giấy vụn, màng vụn, bụi bột phun đã dọn."
+        ],
+        [
+          "Nối đất, khử tĩnh điện bình thường?",
+          "Dây nối đất, thanh khử tĩnh điện không hỏng; không có cảnh báo của đầu đo hơi dung môi."
+        ],
+        [
+          "Lò sấy, đèn UV, thiết bị nhiệt đã an toàn?",
+          "Ngắt hoặc vận hành đúng quy trình; quạt hút hoạt động; không có giấy, màng kẹt."
+        ],
+        [
+          "Lối thoát, phương tiện chữa cháy thông thoáng?",
+          "Không bị hàng hóa che chắn; bình còn áp suất; ghi lại và báo ngay nguy cơ chưa khắc phục."
+        ]
+      ],
+      "note": "Phát hiện nguy cơ: ghi vào sổ giao ca, báo trưởng ca và người phụ trách PCCC để khắc phục ngay.",
+      "source": "Bảng kiểm vận dụng • TL07; TL03",
+      "label": [
+        "KIỂM TRA TRƯỚC KHI GIAO CA",
+        "Phát hiện nguy cơ và khắc phục ngay."
+      ]
+    },
+    {
+      "kind": "sources",
+      "section": "06 / NGUỒN TÀI LIỆU",
+      "title": "Tài liệu tham khảo",
+      "lead": "Bộ Công an • Trường Đại học PCCC • Cục Cảnh sát PCCC & CNCH. Hà Nội, tháng 6/2025.",
+      "items": [
+        [
+          "Tài liệu 07 | Nguồn chính",
+          "Người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ."
+        ],
+        [
+          "Tài liệu 04",
+          "Thành viên đội PCCC và CNCH cơ sở: chữa cháy ban đầu, cứu nạn, sơ cứu."
+        ],
+        [
+          "Tài liệu 03",
+          "Người đứng đầu cơ sở và người được phân công nhiệm vụ PCCC và CNCH tại cơ sở."
+        ],
+        [
+          "Văn bản pháp luật",
+          "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ số 55/2024/QH15 và các văn bản hướng dẫn thi hành."
+        ],
+        [
+          "Nguồn đối chiếu bổ sung",
+          "OSHA: chất lỏng dễ cháy, che chắn máy, cô lập năng lượng, không gian hạn chế. NFPA 30, 77, 86, 652. AHA 2025. NHS: bỏng."
+        ]
+      ],
+      "links": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "Bản biên soạn tuyên truyền ngày 19/12/2026, không thay thế phương án chữa cháy, quy trình vận hành và SDS của từng cơ sở. Liên kết nguồn nằm trong Mục lục › Nguồn tài liệu.",
+      "source": "Ký hiệu TL03, TL04, TL07 dùng tại chân trang theo bộ tài liệu C07 năm 2025.",
+      "label": [
+        "ĐỌC • HIỂU • THỰC HÀNH",
+        "Bấm vào từng mục để mở nguồn."
+      ]
+    },
+    {
+      "kind": "back",
+      "section": "CÙNG XÂY DỰNG XƯỞNG IN AN TOÀN",
+      "title": "An toàn mỗi ca,\nan toàn cả xưởng.",
+      "lead": "Đừng chờ có cháy mới tìm đường thoát.",
+      "items": [
+        [
+          "Nhìn lại vị trí làm việc của bạn",
+          "Lối ra ở đâu? Nút dừng khẩn cấp, bình chữa cháy, vòi rửa mắt ở đâu? Ai chỉ huy tại chỗ khi có sự cố?"
+        ],
+        [
+          "Chia sẻ một kỹ năng hôm nay",
+          "Cùng tổ, ca kiểm tra nguy cơ, tập báo tin, thực hành thoát nạn và cứu người an toàn."
+        ]
+      ],
+      "note": "114  Báo cháy, cứu nạn, cứu hộ     •     115  Cấp cứu y tế",
+      "source": "Ghi nhớ vị trí rõ ràng • Giữ liên lạc • Làm theo chỉ huy",
+      "label": [
+        "AN TOÀN TỪ SỰ CHUẨN BỊ",
+        "Biết nguy cơ. Biết cách thoát. Biết gọi trợ giúp."
+      ]
+    }
+  ]
+}
